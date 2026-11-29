@@ -24271,7 +24271,399 @@
       "transliteration": "IPPu-de ANDu-baa-tu lo unna BAL-ance choopinchandi.",
       "category": "Banking & Money",
       "generated_at": "2026-11-28T01:32:49.261267"
+    },
+    {
+      "english": "I did the hard thing today.",
+      "telugu": "నేను ఇవాళ కష్టమైన పని చేశాను.",
+      "transliteration": "Nēnu Ivaḷa Kaṣṭamaina Pani Chēsānu.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Victory tastes like steady effort.",
+      "telugu": "విజయం స్థిరమైన శ్రమతోనే వస్తుంది.",
+      "transliteration": "Vijayaṁ Sthiramaina Śramatōnē Vasthuṁdi.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m building momentum, one task.",
+      "telugu": "నేను ఒక్కో పని తో మొమెంటం పెంచుకుంటున్నాను.",
+      "transliteration": "Nēnu Okkō Pani Tō Momēṇṭaṁ Peñchukuntunnānu.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Small discipline, big freedom.",
+      "telugu": "చిన్న డిసిప్లిన్, పెద్ద స్వేచ్ఛ.",
+      "transliteration": "Chinna Disiplin, Peddā Svēchḥa.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I finish what I start.",
+      "telugu": "నేను మొదలుపెట్టినది పూర్తిచేస్తాను.",
+      "transliteration": "Nēnu Modalupēṭṭinadi PūrtichEstānu.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I stopped waiting, and acted.",
+      "telugu": "నేను ఎదురు చూడకుండా చర్య తీసుకున్నాను.",
+      "transliteration": "Nēnu Eduru Sūdakaṇḍa Carya Tīsukunnānu.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "My focus is stronger than excuses.",
+      "telugu": "నా దృష్టి, సాకుల కంటే బలంగా ఉంది.",
+      "transliteration": "Nā Dṛṣṭi, Sākuḷa Kañṭe Balaṅgā Undi.",
+      "category": "Success",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Tell me straight, what happened?",
+      "telugu": "నేరుగా చెప్పు, ఏం జరిగింది?",
+      "transliteration": "neruugaa cheppu, EEm jarigindi?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m not trying to be shady.",
+      "telugu": "నిన్ను నెగెటివ్‌గా చూడడం కాదు, నిజంగా.",
+      "transliteration": "ninnu negaTivgaa choodadam kaadu, nijamgaa.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "That plan sounds kinda messy, bro.",
+      "telugu": "ఆ ప్లాన్ కొంచెం గందరగోళంగా ఉంది, బ్రో.",
+      "transliteration": "aa plaan konchem gandaraGolangaa undi, bro.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "No cap, I really missed you.",
+      "telugu": "నో కాప్, నిజంగానే మిమ్మల్ని మిస్సయ్యాను.",
+      "transliteration": "no kaap, nijangaaane mimmlni miss ayyanu",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "You’re good, don’t overdo it.",
+      "telugu": "నువ్వు ఓకే, ఎక్కువగా లాగొద్దు.",
+      "transliteration": "nuvvu oke, ekkuvagaa laagoddU",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Let’s keep it low-key today.",
+      "telugu": "ఈ రోజు సింపుల్‌గా, కాస్త లో-కీగా చేద్దాం.",
+      "transliteration": "ee roju simple gaa, kaastha lo-kee gaa cheddam",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’ll handle it, you just relax.",
+      "telugu": "నేను చూసుకుంటాను, నువ్వు రిలాక్స్ అవ్వు.",
+      "transliteration": "nenu choosukuntaanu, nuvvu rilaks avvu",
+      "category": "Common Native Slang",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Today, choose one brave step.",
+      "telugu": "ఈ రోజు, ఒక ధైర్యమైన అడుగు వేయండి.",
+      "transliteration": "Ee ROOZU, oka dhairyamaina ADUGU Veyandi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Practice gratitude before you check messages.",
+      "telugu": "మెసేజ్‌లు చూసే ముందు కాస్త కృతజ్ఞత చూపించండి.",
+      "transliteration": "MESAJULU chooSE mundu kaastha KRUTAGNATA choopinchandi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Build discipline, not motivation spikes.",
+      "telugu": "ప్రేరణ వచ్చినప్పుడే కాకుండా, క్రమశిక్షణను నిర్మించండి.",
+      "transliteration": "PRAERANA vachchinanppude kaakunda, kramashikshananu NIRMINCHANDI.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Clean one corner, clear one worry.",
+      "telugu": "ఒక మూలని శుభ్రం చేస్తే, ఒక ఆందోళన తేలిపోతుంది.",
+      "transliteration": "Oka Moolani SHUBHRAM cheste, oka aandalana TAELIPotundi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Ask, what would future me thank me for?",
+      "telugu": "భవిష్యత్తులో నా కోసం నేను దేనికి ధన్యవాదాలు చెప్పుకోవాలి?",
+      "transliteration": "BHAVISHYATTHULO na kosam nEnu daeniki DHANYAVAADALU cheppukovaali?",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Let discomfort teach you, gently.",
+      "telugu": "అసౌకర్యం కూడా నెమ్మదిగా నేర్పనివ్వండి.",
+      "transliteration": "Asaukyam kooda NEMMAdigaa nerpanivvandi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Name the fear, then breathe through it.",
+      "telugu": "భయాన్ని పేరు పెట్టండి, తర్వాత దాని మీదుగా శ్వాస తీసుకోండి.",
+      "transliteration": "Bhayanni PERE pettandi, tarvaata daani meedugaa SHVAASA teesukondi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I study with curiosity, not pressure.",
+      "telugu": "ఒత్తిడి కాదు, ఆసక్తితో నేను చదువుతాను.",
+      "transliteration": "ottidi kaadu, aasakthitho nenu chaduthaanu",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Progress loves consistency, even today.",
+      "telugu": "మంచి పురోగతి స్థిరత్వాన్ని కోరుకుంటుంది, ఇవాళ కూడా.",
+      "transliteration": "manchi pragathi sthirathvanni korukuntundi, ivvaal kooda",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "My effort counts, even when silent.",
+      "telugu": "నిశ్శబ్దంగా ఉన్నా నా ప్రయత్నం విలువైనదే.",
+      "transliteration": "nishshabdhamga unna naa prayatnam viluvainadhe",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I can rebuild my routine today.",
+      "telugu": "ఇవాళే నా రొటీన్‌ని మళ్లీ నిర్మించగలను.",
+      "transliteration": "ivvaale naa rooteen ni malli nirminchagalanu",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Telugu will meet me, slowly but surely.",
+      "telugu": "తెలుగు నన్ను కలుస్తుంది, నెమ్మదిగా కానీ ఖచ్చితంగా.",
+      "transliteration": "telugu nannu kalusthundi, nemmadhigaa kaani khachithamgaa",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I choose practice over perfect timing.",
+      "telugu": "పర్ఫెక్ట్ టైమింగ్ కంటే నేను ప్రాక్టీస్ ఎంచుకుంటాను.",
+      "transliteration": "perfect timing kante nenu practice enchukuntaanu",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "One sentence spoken is a victory.",
+      "telugu": "ఒక వాక్యం మాట్లాడినా, అది విజయం.",
+      "transliteration": "oka vaakyam maatlaadina, adi vijayam",
+      "category": "Motivation",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m letting go of that sting.",
+      "telugu": "ఆ గాయం మళ్లీ పట్టుకోకుండా వదులుతున్నాను.",
+      "transliteration": "Aa gaayam malli pattu koakunda vadulutunnanu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "My chest feels heavy right now.",
+      "telugu": "నా ఛాతీ ఇప్పుడే భారంగా ఉంది.",
+      "transliteration": "Naa chaaTi ippuDE bhaarangaa undi.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m trying to stay patient.",
+      "telugu": "నేను ఓపికగా ఉండాలని చూస్తున్నాను.",
+      "transliteration": "Nenu opikagaa undaalani choostunnaanu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "That silence feels uncomfortable to me.",
+      "telugu": "ఆ నిశ్శబ్దం నాకు అసౌకర్యంగా అనిపిస్తోంది.",
+      "transliteration": "Aa nishshabdam naaku asoukyangaa anipistondi.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I feel safe when you’re nearby.",
+      "telugu": "నువ్వు దగ్గర ఉంటే నాకు సురక్షితంగా అనిపిస్తుంది.",
+      "transliteration": "Nuvvu daggara unte naaku surakshitangaa anipistundi.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m choosing hope over worry.",
+      "telugu": "ఆందోళన కంటే ఆశను ఎంచుకుంటున్నాను.",
+      "transliteration": "AandhoLa na kante aashanu enchoosutunnanu.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I need a little space to breathe.",
+      "telugu": "నేను కొంచెం శ్వాస తీసుకునేలా కొంత స్థలం కావాలి.",
+      "transliteration": "Nenu konchem shwaasa teesukune laa konta sthalam kaavaali.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m here, no explanations needed.",
+      "telugu": "నేను ఇక్కడే ఉన్నాను, ఎలాంటి వివరణ అవసరం లేదు.",
+      "transliteration": "Nenu ikkade unnANu, ENtanti vivarana avasaram lEdu.",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Can we make time for coffee?",
+      "telugu": "కాఫీకి సమయం కుదుర్చుకుందామా, స్నేహితా?",
+      "transliteration": "KAFee ki samayam kudurchukundAma, sneehithA?",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Your support feels like home.",
+      "telugu": "మీ సహాయం నాకు ఇంటిలా అనిపిస్తుంది.",
+      "transliteration": "Mee sahAyaM naaku iNtilA anipistundi.",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Let’s brag about each other’s wins.",
+      "telugu": "మనిద్దరం ఒకరి విజయాల గురించి గర్వంగా చెప్పుకుందాం.",
+      "transliteration": "Maniddaram okari vijayAla gurinchi garvanga cheppukundAm.",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I trust you with my silence.",
+      "telugu": "నా నిశ్శబ్దాన్ని మీకే నమ్ముతాను.",
+      "transliteration": "Naa nishshabdAnni meeke nammutaanu.",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "When you text, I exhale.",
+      "telugu": "మీ మెసేజ్ రాగానే నేను ఊపిరి పీలుస్తాను.",
+      "transliteration": "Mee message rAgAnE nEnu oopiri peelistAnu.",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "We’ve got each other, always.",
+      "telugu": "మనిద్దరం ఒకరికి ఒకరం, ఎప్పుడూ.",
+      "transliteration": "Maniddaram okariki okaram, eppUdU.",
+      "category": "Friendship",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I want to love you gently.",
+      "telugu": "నేను నీతో ప్రేమగా, నెమ్మదిగా ప్రేమించాలని అనుకుంటున్నాను.",
+      "transliteration": "Nenū nīthō prēmagā, nemmadhigā prēminchālani anukuntunnānu.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Say yes, if you feel safe.",
+      "telugu": "నీవు సురక్షితంగా అనిపిస్తే, అవును అని చెప్పు.",
+      "transliteration": "Nīvu surakshitangā anipistē, avunu ani cheppu.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m here, no questions right now.",
+      "telugu": "ఇప్పుడే ప్రశ్నలు లేవు, నేను నీతోనే ఉంటాను.",
+      "transliteration": "Ippudē praśnalu lēvu, nēnu nīthōnē untānu.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Let’s plan something small together.",
+      "telugu": "కలిసిఒక చిన్న ప్లాన్ చేద్దాం.",
+      "transliteration": "Kalisi oka chinna plān chēddām.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Your comfort is my favorite place.",
+      "telugu": "నీ సౌకర్యమే నాకు ఇష్టమైన చోటు.",
+      "transliteration": "Nī saukaryamē nāku iṣṭamaina chōṭu.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I’m grateful for you today.",
+      "telugu": "ఈ రోజు నిన్ను చూసి నాకు చాలా కృతజ్ఞతలు.",
+      "transliteration": "Ī rōju ninnu chūsi nāku chāla kr̥tajñatalu.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Even silence feels warm with you.",
+      "telugu": "నీతో ఉన్నప్పుడు నిశ్శబ్దం కూడా వెచ్చగా అనిపిస్తుంది.",
+      "transliteration": "Nīthō unnaappuḍu nishśabdam kuda vechchagā anipistundi.",
+      "category": "Love",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I need a status update now.",
+      "telugu": "నాకిప్పుడు ఈ టాస్క్ స్టేటస్ అప్‌డేట్ కావాలి.",
+      "transliteration": "Naak ippudu ee task status UP-date kaavaali.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Who owns this project, exactly?",
+      "telugu": "ఈ ప్రాజెక్ట్‌ని ఎవరు నేరుగా చూసుకుంటారు?",
+      "transliteration": "Ee project ni evaru nerugaa choosukuntaaru?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Can you review my draft today?",
+      "telugu": "ఈరోజు నా డ్రాఫ్ట్‌ని ఒకసారి చూసి చెప్తారా?",
+      "transliteration": "Ee roju naa draft ni okasaari choosi chepthaaraa?",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Let s set a firm deadline.",
+      "telugu": "ఒక గట్టిపాటి డెడ్‌లైన్ పెట్టేద్దాం.",
+      "transliteration": "Oka gattipaati deadline petteddaam.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I m ready to take this on.",
+      "telugu": "దీనిని నేను తీసుకుని ముందుకు తీసుకెళ్తాను.",
+      "transliteration": "Deenini nenu teesukuni munduku teesukelthaam.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "Please keep me posted by EOD.",
+      "telugu": "రోజు ముగిసేలోపు అప్‌డేట్ ఇస్తూ ఉంచండి.",
+      "transliteration": "Roju mugise lopu UPDATE isthoo unchandi.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
+    },
+    {
+      "english": "I ll join the call in five.",
+      "telugu": "నేను ఐదు నిమిషాల్లో కాల్‌లో జాయిన్ అవుతాను.",
+      "transliteration": "Nenu aidu nimishaallo call lo join avuthaaanu.",
+      "category": "Work & Office",
+      "generated_at": "2026-11-28T23:48:42.171672"
     }
   ],
-  "last_updated": "2026-11-28T01:32:49.261267"
+  "last_updated": "2026-11-28T23:48:42.171672"
 }
