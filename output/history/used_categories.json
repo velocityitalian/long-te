@@ -803,7 +803,39 @@
     {
       "category": "Doctor & Pharmacy",
       "date": "2026-12-05"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-06"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-06"
     }
   ],
-  "last_updated": "2026-12-05T01:07:59.772783"
+  "last_updated": "2026-12-06T00:18:54.091433"
 }
