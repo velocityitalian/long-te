@@ -27015,7 +27015,399 @@
       "transliteration": "Nene mATlADatAnu, nuvvu AlOchi nchaku.",
       "category": "Common Native Slang",
       "generated_at": "2026-12-06T00:18:54.070228"
+    },
+    {
+      "english": "Can I be your safe place?",
+      "telugu": "నేను మీకు సురక్షిత ఆశ్రయంలా ఉండనా?",
+      "transliteration": "Nēnu mīku surakshit āśrayamlā uṇḍānā?",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’m drawn to you, always.",
+      "telugu": "నేను ఎప్పుడూ మీవైపు ఆకర్షితుడిని.",
+      "transliteration": "Nēnu eppuḍū mīvaipe ākṛṣitunī.",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Let’s make space for romance.",
+      "telugu": "మన ప్రేమకు కొంచెం చోటు కల్పిద్దాం.",
+      "transliteration": "Mana prēmakī koñcem cōṭu kalpiddaṁ.",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Your presence calms my mind.",
+      "telugu": "మీ సమీపం నా మనసును ప్రశాంతం చేస్తుంది.",
+      "transliteration": "Mī samīpaṁ nā manasunu praśāntaṁ cēstundi.",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I want your heart, not just time.",
+      "telugu": "నాకు మీ సమయం కాదు, మీ హృదయం కావాలి.",
+      "transliteration": "Nāku mī samayam kādu, mī hr̥dayaṁ kāvāli.",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’ll walk with you, no rush.",
+      "telugu": "ఆతురం లేకుండా, నేను మీతో నడుస్తాను.",
+      "transliteration": "Āturaṁ lēkuṇḍā, nēnu mīto naḍustānu.",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Say it, I’ll listen with love.",
+      "telugu": "చెప్పండి, ప్రేమతో నేను వినేస్తాను.",
+      "transliteration": "Cēppandi, prēmathō nēnu vinestānu.",
+      "category": "Love",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "What fees apply to withdrawals?",
+      "telugu": "నగదు తీసుకుంటే ఏ ఫీజులు వర్తిస్తాయి?",
+      "transliteration": "nagaDu teesukunte e FIiZULu varthisthaayi?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Can you confirm my transfer details?",
+      "telugu": "నా ట్రాన్స్‌ఫర్ వివరాలు మీరు నిర్ధారించగలరా?",
+      "transliteration": "naa TRANSFER vivaraalu meeru nirdhaarinchagalarA?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I think there is a duplicate charge.",
+      "telugu": "ఇక్కడ డూప్లికేట్ ఛార్జ్ ఉందని అనుకుంటున్నాను.",
+      "transliteration": "ikkada DUPLIKET CHARj undani anukuntunnaanu.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "The card declined, what should I do?",
+      "telugu": "కార్డ్ తిరస్కరించబడింది, నేను ఏమి చేయాలి?",
+      "transliteration": "kaard DISkarinchabDindi, nEnu Emi cheyyAli?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Please help me reset my UPI PIN.",
+      "telugu": "నా UPI PIN రీసెట్ చేయడానికి మీరు సహాయం చేయండి.",
+      "transliteration": "naa UPI PIN reeSET cheyyadaniki meeru sahaayam cheyyandi.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "How long does an international transfer take?",
+      "telugu": "అంతర్జాతీయ ట్రాన్స్‌ఫర్ ఎంత సమయం పడుతుంది?",
+      "transliteration": "anTarjAAtIya TRANSFER entha samayam paduthundi?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I want to dispute this transaction.",
+      "telugu": "ఈ లావాదేవీపై నేను వివాదం పెట్టాలనుకుంటున్నాను.",
+      "transliteration": "ee lAvaadEvi pai nEnu vivaadam peTTaalanukuntunnaanu.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Could you bring me water, please?",
+      "telugu": "దయచేసి నాకు నీళ్లు తీసుకొస్తారా?",
+      "transliteration": "DayachEsi naaku nILLu teeskostaraa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I m ready to order now.",
+      "telugu": "ఇప్పుడు ఆర్డర్ చేయడానికి సిద్ధంగా ఉన్నాను.",
+      "transliteration": "Ippudu aarDer chEeyadaniki siddhamgaa unnanu.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "What desserts do you have today?",
+      "telugu": "ఈ రోజు మీరు ఏ డెజర్ట్లు ఉన్నాయి?",
+      "transliteration": "Ee roju meeru e DETsertlu unnayaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Do you have a kids menu?",
+      "telugu": "మీ దగ్గర పిల్లలకు మెనూ ఉందా?",
+      "transliteration": "Mee daggara pillalaku menu undaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Is this dish spicy or not?",
+      "telugu": "ఈ వంటకం మసాలా ఎక్కువగా ఉందా లేదా?",
+      "transliteration": "Ee vantakAm masaaLa ekkuvagaa undaa ledaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "What s the wait time for food?",
+      "telugu": "భోజనం రావడానికి ఎంత సమయం పడుతుంది?",
+      "transliteration": "Bojనం raavadaaniki enta samayam padutundi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Can we sit near the window?",
+      "telugu": "మనం కిటికీ దగ్గర కూర్చోవచ్చా?",
+      "transliteration": "Manam kitiki daggara koorchoVachchaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’ll handle the bills, you relax.",
+      "telugu": "నేను బిల్లులు చూసుకుంటాను, నువ్వు రిలాక్స్ అవ్వు.",
+      "transliteration": "Nēnu bills chuusukuntaanu, nuvvu relax avvu.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Can you pass me the plates?",
+      "telugu": "నాకు ప్లేట్లు పాస్ చేస్తావా?",
+      "transliteration": "Naaku plates paas chEsthaavaa?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Bedrooms need airing, let’s open windows.",
+      "telugu": "పడక గదులకు గాలి అవసరం, మనం కిటికీలు తెద్దాం.",
+      "transliteration": "Padaka gadulaku gaali avasaram, manaM kiTikīlu tettoddaaM.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "The house is quiet, thank you.",
+      "telugu": "ఇంటి ఇంత నిశ్శబ్దం, ధన్యవాదాలు.",
+      "transliteration": "Inti intha nishshabdaM, dhanyavaadaalu.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’ll start dinner, you just rest.",
+      "telugu": "నేను డిన్నర్ మొదలెడతాను, నువ్వు మాత్రం రెస్ట్ చేయి.",
+      "transliteration": "Nēnu dinner modaledathānu, nuvvu maatram rest chēyi.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Let’s make a family schedule tonight.",
+      "telugu": "ఈ రాత్రి మనం కుటుంబ షెడ్యూల్ చేసుకుందాం.",
+      "transliteration": "Ē rātri manaM kuTuMba shedyool chEsukundaam.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Can we pick up together, right now?",
+      "telugu": "ఇప్పుడే మనం కలిసి ఇంటి సర్దుదాం, సరేనా?",
+      "transliteration": "Ivvaḍē manaM kalisi inti sarduḍaam, sarēnaa?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Hi, I’m glad you’re here.",
+      "telugu": "హాయ్, మీరు ఇక్కడ ఉన్నందుకు నాకు ఆనందంగా ఉంది.",
+      "transliteration": "Hai, mIku ikkada unnanduku naku ANandamga undi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Welcome, nice to meet you properly.",
+      "telugu": "స్వాగతం, మిమ్మల్ని నిజంగా కలవడం సంతోషం.",
+      "transliteration": "SwAgatam, mimmalni nijanga kalavadam sanToSham.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Thanks for meeting me, really.",
+      "telugu": "నన్ను కలవడానికి ధన్యవాదాలు, నిజంగా.",
+      "transliteration": "Nannu kalavadaniki dhanyavAdAlu, nijanga.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I appreciate your time, genuinely.",
+      "telugu": "మీ సమయానికి నిజంగా కృతజ్ఞతలు.",
+      "transliteration": "mI samayAniki nijanga krutajnatalu.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "What’s a good way to greet you?",
+      "telugu": "మీకు శుభాకాంక్షలు చెప్పడానికి మంచి విధానం ఏది?",
+      "transliteration": "mIku shubhAkAnkshalu cheppadaniki manchi vidAnam Edi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Before we talk, let’s introduce ourselves.",
+      "telugu": "మనం మాట్లాడే ముందు, మనం మనల్ని పరిచయం చేసుకుందాం.",
+      "transliteration": "Manam mATlADE mundu, manam manalni parichayam chEsukundAm.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Your smile makes this easy, wow.",
+      "telugu": "మీ చిరునవ్వు దీనిని సులభం చేస్తోంది, వావ్.",
+      "transliteration": "mI chirunavvu dInini sulabham chEstondi, vAv.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I notice you, and I care.",
+      "telugu": "నేను గమనిస్తున్నాను, నాకు శ్రద్ధ ఉంది.",
+      "transliteration": "nEnu gamanistunnaanu, naaku SHRADDA undi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Take your time, I’m here.",
+      "telugu": "నీ సమయం తీసుకో, నేను ఇక్కడే ఉన్నాను.",
+      "transliteration": "nee SAMAYAM teesuko, nEn ikkade unnanu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’ll speak up gently, if needed.",
+      "telugu": "అవసరమైతే నేను సున్నితంగా చెప్పుతాను.",
+      "transliteration": "avasaramistae nEn SUNNITANGA chepputaanu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "You’re allowed to change your mind.",
+      "telugu": "నీ మనసు మార్చుకోవడానికి నీకు హక్కుంది.",
+      "transliteration": "nee manasu maarcukoVaadaniki neeku HAKKU undi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’ll help without taking control.",
+      "telugu": "నేను నియంత్రించకుండా సహాయం చేస్తాను.",
+      "transliteration": "nEnu NiyamtRinchakunda sahayaM chestaanu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Let’s solve this together, calmly.",
+      "telugu": "దీనిని కలిసి, ప్రశాంతంగా పరిష్కొందాం.",
+      "transliteration": "deenini KALISI, PRASAANTANGA parishkariddaaM.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I’m sorry, I’ll do better.",
+      "telugu": "నన్ను క్షమించు, నేను బాగా చేస్తాను.",
+      "transliteration": "nannu KSHAMINCHU, nEn baagaa chestaanu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Excuse me, which lane is best?",
+      "telugu": "క్షమించండి, ఏ లేన్ తీసుకోవాలి?",
+      "transliteration": "KSHAMINCHANDI, E LANE TEESUKOVAALI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Can you tell me the fastest way?",
+      "telugu": "త్వరగా ఎలా వెళ్లాలో చెప్పండి.",
+      "transliteration": "TWAREGA ELA VELLALO CHEPPANDI.",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Are there any tolls on this route?",
+      "telugu": "ఈ మార్గంలో టోల్ ఉందా?",
+      "transliteration": "EE MAARGAMLO TOL UNDAA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Is this route safe at night?",
+      "telugu": "రాత్రి సమయంలో ఈ దారి సురక్షితమా?",
+      "transliteration": "RAATRI SAMAYAMLO EE DAARI SURAKSHITAMAA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Can I take a right at the bank?",
+      "telugu": "బ్యాంక్ దగ్గర కుడి తిరగనా?",
+      "transliteration": "BAANK DAGGARA KUDI TIRAGAA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "How do I reach that bridge ahead?",
+      "telugu": "ముందున్న ఆ వంతెనకి ఎలా వెళ్లాలి?",
+      "transliteration": "MUNDU NUNNA AA VANTENKI ELA VELLAALI?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Should I use the underpass here?",
+      "telugu": "ఇక్కడ అండర్‌పాస్ వాడాలా?",
+      "transliteration": "IKKADA UNDERPASS VAADAALAA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Is this the right stop for downtown?",
+      "telugu": "డౌన్‌టౌన్‌కి ఇది సరైన స్టాప్‌నా?",
+      "transliteration": "Downtown ki idi saraina stop naa?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Does this bus go to the airport?",
+      "telugu": "ఈ బస్సు ఎయిర్‌పోర్ట్‌కి వెళ్తుందా?",
+      "transliteration": "Ee bus airport ki veltunda?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Where’s the best place to wait?",
+      "telugu": "ఎక్కడ నిలబడటం మంచిది?",
+      "transliteration": "Ekkada nilabadatam manchidi?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "How do I report a problem?",
+      "telugu": "ఏమన్నా సమస్య ఉంటే ఎలా చెబుతాం?",
+      "transliteration": "Emanna samasya unte ela chebutaam?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Is the bus on time today?",
+      "telugu": "ఈరోజు బస్సు టైంకి వస్తుందా?",
+      "transliteration": "ErojU bus time ki vastunda?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "What’s the easiest route from here?",
+      "telugu": "ఇక్కడి నుంచి సులభంగా ఎలా వెళ్లొచ్చు?",
+      "transliteration": "Ikkadi nunchi sulabhangaa ela vellochchu?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "Does this route have free transfers?",
+      "telugu": "ఈ రూట్‌లో ఫ్రీ ట్రాన్స్‌ఫర్ ఉందా?",
+      "transliteration": "Ee route lō free transfer undaa?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-07T00:26:43.305821"
     }
   ],
-  "last_updated": "2026-12-06T00:18:54.070228"
+  "last_updated": "2026-12-07T00:26:43.305821"
 }
