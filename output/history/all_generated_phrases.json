@@ -27407,7 +27407,399 @@
       "transliteration": "Ee route lō free transfer undaa?",
       "category": "Public Transportation",
       "generated_at": "2026-12-07T00:26:43.305821"
+    },
+    {
+      "english": "I choose peace, even online.",
+      "telugu": "నేను ఆన్లైన్‌లో కూడా శాంతిని ఎంచుకుంటాను.",
+      "transliteration": "nēnu ānlain-lō kūḍā shāntini eñchukuntānu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Small steps count more today.",
+      "telugu": "ఈ రోజు చిన్న అడుగులే ఎక్కువ విలువ.",
+      "transliteration": "ī rōju chinna aḍugulē ekkuva viluva",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I let problems wait for tomorrow.",
+      "telugu": "సమస్యలు రేపటికి ఎదురుచూడనిస్తాను.",
+      "transliteration": "samasyaḷu rēpatiki eduru-chūḍanistānu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I warm up before I rush.",
+      "telugu": "నేను తొందరపడే ముందు నన్ను సిద్ధం చేస్తాను.",
+      "transliteration": "nēnu tōndarapaḍē muṁdu nannu siddhaṁ chēstānū",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "My energy matters more than speed.",
+      "telugu": "నా శక్తి వేగం కంటే ముఖ్యమే.",
+      "transliteration": "nā shakti vēgaṁ kaṇṭē mukhyamē",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I notice stress, then soften.",
+      "telugu": "నేను ఒత్తిడిని గమనించి, మృదువుగా మారుతాను.",
+      "transliteration": "nēnu ot-tidi ni gamanichi, mṛduvugā mārutānu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I end my day on kindness.",
+      "telugu": "నేను నా రోజును దయతో ముగిస్తాను.",
+      "transliteration": "nēnu nā rōzu-nu dayatō mugistānu",
+      "category": "Positive Life",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I set a timer and enjoy.",
+      "telugu": "టైమర్ పెట్టుకుని, దాన్ని ఆస్వాదిస్తాను.",
+      "transliteration": "TAYmer pettukuni, daanni aaswaadisthaanu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I learn one small thing today.",
+      "telugu": "ఈ రోజు ఒక్క చిన్న విషయం నేర్చుకుంటాను.",
+      "transliteration": "EE roju okka chinna vishayam nerchukuntaanu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "My hobby helps me sleep better.",
+      "telugu": "నా అభిరుచి నాకు బాగా నిద్ర వచ్చేలా చేస్తుంది.",
+      "transliteration": "Naa abhiruChi naaku baagaa nidra vacchElaa chesthundi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I take a break with sketching.",
+      "telugu": "స్కెచింగ్ తో ఒక విరామం తీసుకుంటాను.",
+      "transliteration": "SKEching to oka viraamam teesukuntaanu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I play music while I fold laundry.",
+      "telugu": "బట్టలు మడతపెడుతుంటే సంగీతం పెట్టుకుంటాను.",
+      "transliteration": "BATTalu maDatapెడuthunte MUSIC pettukuntaanu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I call a friend, then unwind.",
+      "telugu": "ఒక స్నేహితుడికి కాల్ చేసి, తర్వాత రిలాక్స్ అవుతాను.",
+      "transliteration": "Oka sneihitudiki CALL chesi, taruvata relax avuthaanu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I try a new recipe on weekends.",
+      "telugu": "వీకెండ్స్ లో కొత్త వంటకం ట్రై చేస్తాను.",
+      "transliteration": "WEEKends lo kottha vantakam TRY chestaanu.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Happiness finds me in tiny moments",
+      "telugu": "ఆనందం చిన్న క్షణాల్లో నన్ను కలుస్తుంది",
+      "transliteration": "Aanandam chinna kshanaalalo nannu kalusthundi",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I pick one good thing to notice",
+      "telugu": "నేను గమనించడానికి ఒక మంచి విషయాన్ని ఎంచుకుంటాను",
+      "transliteration": "Nenu gamaninchadaniki oka manchi vishayaanni enchukuntaanu",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "My breath makes room for calm",
+      "telugu": "నా శ్వాస ప్రశాంతతకు స్థలం చేస్తుంది",
+      "transliteration": "Naa shvaasa prashaanthatiki sthalam chesthundi",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I let relief arrive without guilt",
+      "telugu": "నేరం లేకుండా ఉపశమనం రానివ్వుతాను",
+      "transliteration": "Neram lekunda upashamanam raanivvuthaaanu",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I choose to forgive, slowly",
+      "telugu": "నేను క్షమించాలని ఎంచుకుంటాను, నెమ్మదిగా",
+      "transliteration": "Nenu kshaminchaalani enchukuntaanu, nemmadhigaa",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Gratitude is my daily reset button",
+      "telugu": "కృతజ్ఞత నా రోజువారీ రీసెట్ బటన్",
+      "transliteration": "Kruthagnatha naa rojuvaari reset button",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I say yes to what feels safe",
+      "telugu": "భద్రంగా అనిపించేదానికి నేను అవును అంటాను",
+      "transliteration": "Bhadraangaa anipinchedaaniki nenu avunu antaanu",
+      "category": "Happiness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Your patience helped me breathe.",
+      "telugu": "మీ సహనం నన్ను ఊపిరి పీల్చేలా చేసింది.",
+      "transliteration": "mee sahanaM nannu oopiri peelchEla chEsindi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I’m thankful you stayed kind today.",
+      "telugu": "ఈ రోజు కూడా మీరు దయగా ఉన్నందుకు నేను కృతజ్ఞుడ్ని.",
+      "transliteration": "ee roju kooDa meeDayagaa unnanduku nEnu kruthajnYuDni.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Thank you for the calm presence.",
+      "telugu": "నిశ్శబ్దంగా మీ ఉనికి కోసం ధన్యవాదాలు.",
+      "transliteration": "nishshabdamgaa mee uniki kOsaM dhanyavaadaalu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "You reminded me I’m not alone.",
+      "telugu": "మీరు నన్ను నేను ఒంటరిగా లేనని గుర్తు చేశారు.",
+      "transliteration": "meeRu nannu nEnu onTari gaa lEnani gurthu chEsaaru.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I appreciate your steady encouragement, truly.",
+      "telugu": "మీ స్థిరమైన ప్రోత్సాహానికి నిజంగా కృతజ్ఞతలు.",
+      "transliteration": "mee sThiramaina protshaahaaaniki nijangaa kruthajnYatalu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Thanks for catching me gently.",
+      "telugu": "మీరు నన్ను మృదువుగా పట్టుకున్నందుకు ధన్యవాదాలు.",
+      "transliteration": "meeRu nannu mruduvugaa pattu kunnanduku dhanyavaadaalu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I notice how you show up.",
+      "telugu": "మీరు ఎలా హాజరవుతారో నేను గమనిస్తున్నాను.",
+      "transliteration": "meeRu elaa haajaravutaaaro nEnu gamanisthunnaanu.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Inhale, and release the grip",
+      "telugu": "ఊపిరి పీల్చి, పట్టును వదిలేద్దాం",
+      "transliteration": "Uppiri peelchi, paTTunu vidaddām",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Let your chest feel room",
+      "telugu": "మీ ఛాతీకి స్థలం ఇవ్వండి, శాంతిగా",
+      "transliteration": "Mee chātīki sthalam ivvandi, shāntigā",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I put my feet on the floor",
+      "telugu": "నేను నా పాదాలను నేలపై నిలిపేస్తాను",
+      "transliteration": "Nēnu nā pādālu nēlapaị nilipestānū",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "My thoughts can pass without me",
+      "telugu": "నా ఆలోచనలు నన్ను లేకుండా వెళ్లిపోవచ్చు",
+      "transliteration": "Nā ālochనalu nannu lēkunḍā veLLipōvachchu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Choose soft attention, not control",
+      "telugu": "నియంత్రణ కాదు, సున్నితమైన దృష్టి ఎంచుకుంటాను",
+      "transliteration": "Niyantraṇa kādu, sunnitamaina dṛṣṭi eñchukuṇṭānū",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I unclench, even my fingers",
+      "telugu": "నేను నా వేళ్లను కూడా బిగింపు నుంచి వదులుతాను",
+      "transliteration": "Nēnu nā vēḷḷanu kooda bigimpu nunchi vaduLutānū",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "It’s okay to feel, not fix",
+      "telugu": "సరి చేయాల్సిన అవసరం లేదు, అనుభవించటం చాలు",
+      "transliteration": "Sari cheyālsina avasaram lēdu, anubhavinchaṭam chālu",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Can I get a wake-up call?",
+      "telugu": "వేక్-అప్ కాల్ ఇవ్వగలరా?",
+      "transliteration": "VeK-up call ivvagalaraa?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "What floor is my room on?",
+      "telugu": "నా గది ఏ అంతస్తులో ఉంది?",
+      "transliteration": "Naa gadi ye ansta-lo undi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "How do I pay for parking?",
+      "telugu": "పార్కింగ్‌కు ఎలా చెల్లించాలి?",
+      "transliteration": "Paar-king-kuu ela chellinchali?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Is there free breakfast for kids?",
+      "telugu": "పిల్లలకు ఉచిత బ్రేక్‌ఫాస్ట్ ఉందా?",
+      "transliteration": "Pillalaku uchitha brekfasT undaa?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Do you have late-night snacks?",
+      "telugu": "రాత్రి ఆలస్యంగా స్నాక్స్ దొరుకుతాయా?",
+      "transliteration": "Raatri aalasyangaa snacks dorukutaayaa?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Can I have a city map, please?",
+      "telugu": "దయచేసి సిటీ మ్యాప్ ఇస్తారా?",
+      "transliteration": "Dayachesi city map istaraa?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "What’s the Wi Fi password?",
+      "telugu": "వై ఫై పాస్‌వర్డ్ ఏమిటి?",
+      "transliteration": "Vai fai paasvaRD emiti?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Notice your posture, gently straighten",
+      "telugu": "మీ భంగిమను గమనించండి, నెమ్మదిగా సరిచేసుకోండి",
+      "transliteration": "mee bhaangimanu gamaninchandi, nemmadi gaa sarichesukondi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Loosen your grip on whatever you hold",
+      "telugu": "మీరు పట్టుకున్న దానిపై పట్టును తేలిక చేయండి",
+      "transliteration": "meeru pattukunna daanipai pattunu telika cheyyandi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Exhale fully, then let go again",
+      "telugu": "పూర్తిగా ఊదండి, మళ్లీ వదిలేయండి",
+      "transliteration": "poorthigaa oodandi, malli vadileyandi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Hear your name, say it kindly inside",
+      "telugu": "మీ పేరును వినిపించుకోండి, లోపలే స్నేహంగా పలకండి",
+      "transliteration": "mee perunu vinipinchukondi, lopale snehanga palakandi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Feel one hand, then the other",
+      "telugu": "ఒక చేతిని అనుభవించండి, తర్వాత మరో చేతిని",
+      "transliteration": "oka cheyini anubhavinchandi, tarvata maro cheyini",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Soften your eyes, like morning light",
+      "telugu": "మీ కళ్లను మృదువుగా చేయండి, ఉదయం వెలుగులా",
+      "transliteration": "mee kallanu mridu gaa cheyyandi, udayam velugulaa",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Watch the itch, let it pass",
+      "telugu": "చులకను గమనించండి, అది పోనివ్వండి",
+      "transliteration": "chulakanu gamaninchandi, adi poneivvandi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Thanks, I forgive you, fully.",
+      "telugu": "ధన్యవాదాలు, నేను నిన్ను పూర్తిగా క్షమిస్తున్నాను.",
+      "transliteration": "Danyavaadalu, nEnu ninnu pUrthigaa kshamIstunnaanu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I hear you, and I forgive.",
+      "telugu": "నీ మాట వినాను, నిన్ను క్షమిస్తున్నాను.",
+      "transliteration": "Nee maata vinnaanu, ninnu kshamIstunnaanu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "Let it be, we both move on.",
+      "telugu": "అలాగే ఉంచేద్దాం, మనిద్దరం ముందుకు సాగుదాం.",
+      "transliteration": "Alaage unchuddhām, maniddaram muMdunaku saaguddaam.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I won’t hold this against you.",
+      "telugu": "నేను దీన్ని నీ మీద పట్టుకోను.",
+      "transliteration": "Nēnu dInni nī mēeda patti-koanu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "My heart is ready to forgive.",
+      "telugu": "నా హృదయం క్షమించడానికి సిద్ధంగా ఉంది.",
+      "transliteration": "Naa hrudayam kshaminchadaaniki siddhangaa undi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "I choose forgiveness over being upset.",
+      "telugu": "కోపంగా ఉండటంకన్నా క్షమించడం ఎంచుకుంటున్నాను.",
+      "transliteration": "Kopangaa undatam kanna kshaminchadam eNchukuntunnaanu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
+    },
+    {
+      "english": "We can start fresh, sincerely.",
+      "telugu": "మనము నిజంగా కొత్తగా మొదలుపెట్టొచ్చు.",
+      "transliteration": "Manamu nijangaa kotthagaa modalupeṭṭochchu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T06:18:49.128957"
     }
   ],
-  "last_updated": "2026-12-07T00:26:43.305821"
+  "last_updated": "2026-12-08T06:18:49.128957"
 }
