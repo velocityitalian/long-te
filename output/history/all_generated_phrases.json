@@ -30935,7 +30935,399 @@
       "transliteration": "Chedu rōjinā, nēnu okka pani chestānu.",
       "category": "Perseverance",
       "generated_at": "2026-12-16T08:44:55.182199"
+    },
+    {
+      "english": "Is the heat easing up now?",
+      "telugu": "ఈ వేడి ఇప్పుడు తగ్గుతోందా?",
+      "transliteration": "Ee VEdi ippuDu taggutondaa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Morning sun feels gentler today.",
+      "telugu": "ఈ ఉదయం సూర్యుడు ఈరోజు మృదువుగా అనిపిస్తున్నాడు.",
+      "transliteration": "Ee Udayam SuryuDu eeRoju MruDuvugaa anipistunnaaDu.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Do we get any rain later?",
+      "telugu": "తర్వాత ఎప్పుడైనా వర్షం పడుతుందా?",
+      "transliteration": "Tarvaata eppuDainaa varsham padutundaa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "The clouds are thinning out.",
+      "telugu": "మేఘాలు తగ్గుతూ కనిపిస్తున్నాయి.",
+      "transliteration": "Meghalu taggutuu kanipistunnaayi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "It’s cooler near the windows.",
+      "telugu": "కిటికీ దగ్గర కొంచెం చల్లగా ఉంది.",
+      "transliteration": "KiTikii daggara konchem CHallagaa undi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Have you noticed the air pressure?",
+      "telugu": "గాలిలో ఒత్తిడి మీరు గమనించారా?",
+      "transliteration": "Gaalilo otthidi meeru gamaninchaaraa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I hear sprinklers down the street.",
+      "telugu": "వీధి చివర్లో నీళ్ళు చిమ్ముతున్న శబ్దం వినిపిస్తోంది.",
+      "transliteration": "VeeDhi chivarlo neeLLu chimmutunna shabdam vinipistondi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Do you have decaf coffee today",
+      "telugu": "మీ దగ్గర ఈ రోజు డెకాఫ్ కాఫీ ఉందా",
+      "transliteration": "Mee daggara ee roju DEK-af kAafee undaa",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Can I get a caramel drizzle",
+      "telugu": "ఇందులో కారమెల్ సాస్ వేసి ఇస్తారా",
+      "transliteration": "Indulo kARamel sAAus vesi isTAaraa",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "What pastries pair well with espresso",
+      "telugu": "ఎస్ప్రెస్సోతో బాగా సరిపోయే పేస్ట్రీలు ఏమిటి",
+      "transliteration": "es-PRESS-oh-to baagaa saripoyye PEST-ree-lu E-miti",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Is the bread still warm, please",
+      "telugu": "బ్రెడ్ ఇంకా వెచ్చగా ఉందా, దయచేసి",
+      "transliteration": "bread inkaa vecchagaa undaa, dayachEesi",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Do you sell whole cakes to go",
+      "telugu": "టు గోకి మొత్తం కేక్‌లు కూడా అమ్ముతారా",
+      "transliteration": "tu-go-ki motta kaek- lu koodaa ammutaaraa",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I need an extra shot of espresso",
+      "telugu": "నాకు ఎక్స్‌ట్రా షాట్ ఎస్ప్రెస్సో కావాలి",
+      "transliteration": "naaku EK-struh shOT es-PRESS-oh kaavaali",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "What time do you start baking",
+      "telugu": "మీరు బేకింగ్ ఎన్ని గంటలకు మొదలుపెడతారు",
+      "transliteration": "mee ru BEE-king enni gantaa-laku modalu peDutaaru",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I doodle with coffee foam swirls.",
+      "telugu": "నేను కాఫీ ఫోమ్ స్విర్ల్స్‌తో గీస్తాను,",
+      "transliteration": "nenu kaapee phom swirls-too geestaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I turn a broken pen into art.",
+      "telugu": "నా పెన్ పనిచేయకపోయినా, దానితో కళ చేస్తాను,",
+      "transliteration": "naa pen pani cheyakapoinaa, daanitō kala chestaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I turn waiting rooms into story prompts.",
+      "telugu": "వెయిటింగ్ రూమ్‌లోనే కథకి ఐడియాలు పట్టుకుంటాను,",
+      "transliteration": "veiting room-lōnē kathaki aiideeyalu pattukuntaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I remix words on my fridge magnets.",
+      "telugu": "ఫ్రిజ్ మాగ్నెట్ల మీద ఉన్న మాటలను కొత్తగా కలుపుతాను,",
+      "transliteration": "phrj māknetla meeda unna maatalanu kotthaga kaluputaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I sing my chores in silly voices.",
+      "telugu": "చోర్లను చిన్నపిల్లల గొంతులతో పాటలా చేస్తాను,",
+      "transliteration": "chor-lanu chinnapillala goontulō paatalaa chestaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I rewrite emails with kinder endings.",
+      "telugu": "ఇమెయిల్స్‌ను మృదువైన ముగింపులతో మళ్లీ రాస్తాను,",
+      "transliteration": "imeeyils-nu mrduvain mugింపul-too malli raastaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I make up nicknames for everyday sounds.",
+      "telugu": "రోజూ వినే శబ్దాలకు ముద్దు పేర్లు పెడతాను,",
+      "transliteration": "rojū vinee shabdālaku muddū perlu pedataanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "My confidence grows with each attempt.",
+      "telugu": "నా ప్రయత్నంతో నా నమ్మకం పెరుగుతోంది.",
+      "transliteration": "Naa prayatnam tho naa nammakaM peruguthondi.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Small discomfort means growth is near.",
+      "telugu": "చిన్న అసౌకర్యం అంటే వృద్ధి దగ్గరే ఉంది.",
+      "transliteration": "Chinna asoukharyam ante vruddhi daggare undi.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I make room for new skills.",
+      "telugu": "కొత్త నైపుణ్యాలకు నేను స్థలం కల్పిస్తాను.",
+      "transliteration": "Kottha naipunyaalaku nenu sthalam kalpisthaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Today I focus on better habits.",
+      "telugu": "ఈ రోజు నేను మెరుగైన అలవాట్లపై దృష్టి పెడతాను.",
+      "transliteration": "Ee roju nenu merugaina alavaatla pai drushti pedathaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I ask, then follow through fast.",
+      "telugu": "నేను అడిగి, వెంటనే పూర్తి చేస్తాను.",
+      "transliteration": "Nenu adigi, ventane poorti chesthaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I turn uncertainty into clear next steps.",
+      "telugu": "అస్పష్టతను స్పష్టమైన తదుపరి అడుగులుగా మార్చుకుంటాను.",
+      "transliteration": "Asphashtatha ni spashthamina thadupuri adugulugaa marchukuntaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I learn by doing, not waiting.",
+      "telugu": "నేను వేచిచూడకుండా, చేస్తూ నేర్చుకుంటాను.",
+      "transliteration": "Nenu vechichoodakunda, chesthu nerchukuntaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Slow is fine, just keep going.",
+      "telugu": "నెమ్మదిగా అయినా సరే, కొనసాగించు.",
+      "transliteration": "Nemmadi kāna sarē, konasāgu.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Say it softly, I’ll understand.",
+      "telugu": "నెమ్మదిగా చెప్పు, నాకు అర్థం అవుతుంది.",
+      "transliteration": "Nemmadi gā cheppu, nāku ardam avuthundi.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "No pressure, we can try later.",
+      "telugu": "ఒత్తిడి లేదు, తర్వాత ప్రయత్నిద్దాం.",
+      "transliteration": "Otthidi lēdu, taruvāta prayatnistā.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "We’ll stop now, then restart calmly.",
+      "telugu": "ఇప్పుడే ఆపుదాం, తర్వాత ప్రశాంతంగా మళ్లీ మొదలెడదాం.",
+      "transliteration": "Ippudē āpudām, taruvāta prashāntangā malli modaledadām.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Take a moment, think it through.",
+      "telugu": "ఒక్క క్షణం, బాగా ఆలోచించు.",
+      "transliteration": "Oka kshaṇam, bāgā ālōchiñcu.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "It’s okay, answer when you’re ready.",
+      "telugu": "పర్వాలేదు, నువ్వు సిద్ధమయ్యాక సమాధానం చెప్పు.",
+      "transliteration": "Parvālēdu, nuvvu siddhamayyāka samādhānaṁ cheppu.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I’m listening, don’t rush your words.",
+      "telugu": "నేను వింటున్నాను, మాటలు తొందరపడకు.",
+      "transliteration": "Nēnu vintunnānu, māṭalu tōndara padaku.",
+      "category": "Patience",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Party tonight, come early for snacks.",
+      "telugu": "ఈ రాత్రి పార్టీ, స్నాక్స్ కోసం ముందే రండి.",
+      "transliteration": "ee rAtri pArtI, snAks kOsaM mundE randi.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Shoes off, cozy vibes only tonight.",
+      "telugu": "షూస్ తీసేయండి, ఈ రాత్రి కేవలం కోజీ వైబ్స్ మాత్రమే.",
+      "transliteration": "shUs tIseyandi, ee rAtri kEvalaM kOZI vaib s mAtramE.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "We saved you, grab the comfy chair.",
+      "telugu": "మీ కోసం సేవ్ చేశాం, సౌకర్యమైన కుర్చీ తీసుకోండి.",
+      "transliteration": "mI kOsam sEv chEShAm, saukaryamaina kurchI tIsukondi.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "First, check in at the table.",
+      "telugu": "ముందుగా, టేబుల్ వద్ద చెక్ ఇన్ చేయండి.",
+      "transliteration": "muMdugA, Tebul vadda chek-in chEyandi.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I brought extra plates, don t worry.",
+      "telugu": "అదనపు ప్లేట్లు తెచ్చాను, టెన్షన్ పడకండి.",
+      "transliteration": "adhAnapu pleTLu techchAnu, ten shan paDakumdi.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Let s do a quick warmup game.",
+      "telugu": "త్వరగా ఒక వార్మప్ గేమ్ ఆడదాం.",
+      "transliteration": "tvaragA oka wArmAp gEm ADadAm.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "That dance move was amazing, seriously.",
+      "telugu": "ఆ డాన్స్ మూమెంట్ అద్భుతం, నిజంగా.",
+      "transliteration": "A dAn s mUm eMT adbhutam, nijangA.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I need a hospital now, please.",
+      "telugu": "నాకు ఇప్పుడు వెంటనే హాస్పిటల్ కావాలి, దయచేసి.",
+      "transliteration": "Naaku ippude vEnTane hospital kaavaali, dayachEsi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "My breathing is getting worse.",
+      "telugu": "నా శ్వాస కష్టమవుతూ, మరింత చెడ్డుతోంది.",
+      "transliteration": "Naa svaasa kastamavutU, marింత cheddadutundi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Call an ambulance, I can’t move.",
+      "telugu": "అంబులెన్స్ కాల్ చేయండి, నేను కదలలేకపోతున్నాను.",
+      "transliteration": "AmbulanS call chEyyandi, nEnu kadalalEkapOtunnaanu.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "My skin itches all over suddenly.",
+      "telugu": "అचानक నా శరీరం మొత్తం దురదగా ఉంది.",
+      "transliteration": "AchanakA naa shareeram mottaM duradaga undi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I have swelling under my tongue.",
+      "telugu": "నా నాలుక కింద వాపు వస్తోంది.",
+      "transliteration": "Naa naaluka kindha vaapu vastOndi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I swallowed a coin, please help.",
+      "telugu": "నేను ఒక నాణెం మింగేశాను, దయచేసి సహాయం చేయండి.",
+      "transliteration": "NEnu oka naaNEm mingEsaanu, dayachEsi sahaayam cheyyandi.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I’m not able to speak clearly.",
+      "telugu": "నాకు స్పష్టంగా మాట్లాడలేకపోతున్నాను.",
+      "transliteration": "Naaku spashTamgaa maatlaadalEkapOtunnaanu.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I can be brave and tired.",
+      "telugu": "నేను ధైర్యంగా ఉండగలను, అలసిపోయినా.",
+      "transliteration": "Nēnu dhairyanga uṇḍagalan̄u, alasipoyinaā.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Let fear knock, I answer anyway.",
+      "telugu": "భయం తట్టినా, నేను ఏమైనా జవాబిస్తాను.",
+      "transliteration": "Bhayaṁ tattinaā, nēnu ēmainā javābīstānu.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I trust myself to try.",
+      "telugu": "నేను ప్రయత్నించడానికి నన్నే నమ్ముకుంటాను.",
+      "transliteration": "Nēnu prayatnin̄chadan̄iki nānnē nammukuntānu.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "My voice deserves to be heard.",
+      "telugu": "నా గొంతు వినిపించుకోవాలి.",
+      "transliteration": "Nā gontu vinipin̄chukōvāli.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "Even small risks build strength.",
+      "telugu": "చిన్న చిన్న రిస్కులు కూడా బలాన్ని పెంచుతాయి.",
+      "transliteration": "Cinna cinna riskulu kūḍā balāni peñcutaayi.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I won’t shrink when it matters.",
+      "telugu": "అది ముఖ్యమైనప్పుడు నేను చిన్నదాన్ని అవ్వను.",
+      "transliteration": "Adi mukhyaṅgā un̄nappuḍu nēnu cinnadāni avvanu.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
+    },
+    {
+      "english": "I’ll speak up before I overthink.",
+      "telugu": "నేను ఎక్కువగా ఆలోచించే ముందు మాట్లాడతాను.",
+      "transliteration": "Nēnu ekkuvaga ālōcin̄cē mundu mātāḍatānu.",
+      "category": "Courage",
+      "generated_at": "2026-12-17T00:23:33.752594"
     }
   ],
-  "last_updated": "2026-12-16T08:44:55.182199"
+  "last_updated": "2026-12-17T00:23:33.752594"
 }
