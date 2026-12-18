@@ -31719,7 +31719,399 @@
       "transliteration": "nēnu nā bāṭil malli nimpestānu, maṟcipōkunda.",
       "category": "Daily Routine",
       "generated_at": "2026-12-17T22:18:52.201188"
+    },
+    {
+      "english": "Could this be viral or bacterial?",
+      "telugu": "ఇది వైరల్ లేక బ్యాక్టీరియా కావచ్చా, డాక్టర్?",
+      "transliteration": "Idi VIRAL lEka BAkTIRIA kaavachaa, DOCTOR?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I need a refill for my inhaler.",
+      "telugu": "నా ఇన్హేలర్‌కు రీఫిల్ కావాలి.",
+      "transliteration": "Naa INHEELAR ku reeFIL kaavaali.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Where can I see the pharmacist?",
+      "telugu": "ఫార్మసిస్ట్‌ని ఎక్కడ కలవాలి?",
+      "transliteration": "Phaarmasist ni Ekkada kalavaali?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Do you have a generic option?",
+      "telugu": "ఇది జెనెరిక్‌గా కూడా ఉందా?",
+      "transliteration": "Idi GENeRik gaa koodaa undaa?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’m checking my blood sugar today.",
+      "telugu": "ఈరోజు నా బ్లడ్ షుగర్ చెక్ చేయించుకోవాలి.",
+      "transliteration": "Ee rojU naa BLOOD SHUGER chek kEeyinchukovaali.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Can you help me read this label?",
+      "telugu": "ఈ మందు లేబుల్ చదవడానికి సహాయం చేస్తారా?",
+      "transliteration": "Ee MAnDU LABEL chadavamdaaniki sahayam chEstaar aa?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Is this medicine for pain or fever?",
+      "telugu": "ఇది నొప్పికి నా జ్వరం కోసం?",
+      "transliteration": "Idi NOPPI ki naa JAVARUm korOsa?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’ll speak, then learn what’s next.",
+      "telugu": "నేను మాట్లాడతాను, ఆ తర్వాత ఏమి నేర్చుకోవాలో తెలుసుకుంటాను.",
+      "transliteration": "Nenu maatlaadathaanu, aa tharuvaatha emi nerchukovalo telusukuntaanu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Confidence comes from showing up daily.",
+      "telugu": "ప్రతి రోజు కనిపించడం ద్వారానే నాకు నమ్మకం వస్తుంది.",
+      "transliteration": "Prathi roju kanipinchaadam dwaarane naaku nammakam vasthundi.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Small effort, big momentum, keep going.",
+      "telugu": "చిన్న ప్రయత్నం, పెద్ద ఊపు, ఇంకా కొనసాగించండి.",
+      "transliteration": "Chinna prayatnam, pedda oopu, inkaa konasaagiddam.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I can handle one awkward sentence.",
+      "telugu": "ఒక అసౌకర్యకరమైన వాక్యాన్ని కూడా నేనెత్తగలను.",
+      "transliteration": "Oka asoukyakaramaIyana vaakyaanni kooda nenethtagalanu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Let my curiosity drive every study.",
+      "telugu": "నా ఆసక్తే ప్రతి చదువును నడిపిస్తుందనుకోండి.",
+      "transliteration": "Naa asakthi e prathi chaduvunu nadipisthundhanukondi.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’m building habit, not perfection.",
+      "telugu": "నేను పరిపూర్ణత కాదు, అలవాటు నిర్మిస్తున్నాను.",
+      "transliteration": "Nenu paripoornatha kaadu, alavaat nirmisthunnaanu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Even in silence, I keep training.",
+      "telugu": "నిశ్శబ్దంగా ఉన్నా కూడా నేను సాధన ఆపను.",
+      "transliteration": "Nishshabdamgaa unnaaa kooda nenu saadhana aapanu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Your patience calms my heart.",
+      "telugu": "మీ సహనం నా హృదయాన్ని శాంతపరుస్తుంది.",
+      "transliteration": "Mee sahanam naa hrudayaanni shaantaparestundi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I appreciate your steady kindness.",
+      "telugu": "మీ స్థిరమైన దయ ని నేను నిజంగా అభినందిస్తున్నాను.",
+      "transliteration": "Mee sthairyamaina daya ni nenu nijamga abhinandistunnaanu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I feel cared for, not judged.",
+      "telugu": "నేను తీర్పు లాగా కాకుండా, చూసుకుంటున్నట్లుగా అనిపిస్తోంది.",
+      "transliteration": "Nenu teerpu laaga kaakunda, choosukuntunnatlu anipistondi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "That was so thoughtful of you.",
+      "telugu": "అది మీ వైపు నుంచి చాలా ఆలోచనాత్మకంగా ఉంది.",
+      "transliteration": "Adi mee vaipu nunchi chaala aalochanaatmakamgaa undi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "You made this moment feel safe.",
+      "telugu": "మీ వల్ల ఈ క్షణం నాకు సురక్షితంగా అనిపిస్తోంది.",
+      "transliteration": "Mee valla ee kshanam naaku surakshitanga anipistondi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’m grateful you speak with care.",
+      "telugu": "మీరు జాగ్రత్తగా మాట్లాడుతున్నందుకు నాకు కృతజ్ఞతలు.",
+      "transliteration": "Meeru jaagrattaga maatlaadutunnanduku naaku krutajnatalu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Please take it easy with me.",
+      "telugu": "నా తో మీరు తేలికగా, ఓపికగా ఉండండి.",
+      "transliteration": "Naa tho meeru telikaga, opikaga undandi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I need a bank statement for Visa",
+      "telugu": "నాకి వీసా కోసం బ్యాంక్ స్టేట్‌మెంట్ కావాలి",
+      "transliteration": "Naa ki VI SA varten BANK STATEMENT kaavaali",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Can you waive this ATM fee?",
+      "telugu": "ఈ ఏటీఎం ఫీని మాఫీ చేయగలరా",
+      "transliteration": "Ee ATM fee ni MAA FI cheyyagalaraa",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "My card was charged, but item failed",
+      "telugu": "కార్డు చార్జ్ అయ్యింది, కానీ లావాదేవీ విఫలమైంది",
+      "transliteration": "CARD CHAAJ j ayyindi, kaani laavaadevi viphala maindi",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I want to block UPI for safety",
+      "telugu": "భద్రత కోసం నా UPIని బ్లాక్ చేయాలనుకుంటున్నాను",
+      "transliteration": "Bhadhrata koraku naa UPI ni BLOCK cheyaalanukuntunnaanu",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "How do I update my phone number?",
+      "telugu": "నా ఫోన్ నంబర్‌ని ఎలా అప్‌డేట్ చేయాలి",
+      "transliteration": "Naa phone number ni yelaa update cheyyaali",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "What is my daily UPI limit?",
+      "telugu": "నా రోజువారీ UPI లిమిట్ ఎంత",
+      "transliteration": "Naa roju vaari UPI LIMIT entha",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I got an OTP I did not request",
+      "telugu": "నేను రిక్వెస్ట్ చేయని OTP వచ్చింది",
+      "transliteration": "Nenu request cheyyani OTP vachchindi",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Win the first five minutes daily.",
+      "telugu": "ప్రతి రోజు మొదటి ఐదు నిమిషాలు గెలవండి,",
+      "transliteration": "Prati roju modati aiidu nimishaalu gelavandi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Replace scrolling with one meaningful task.",
+      "telugu": "స్క్రోలింగ్ బదులు ఒక అర్థవంతమైన పని చేయండి,",
+      "transliteration": "Skroling badulu oka arthavammaina pani cheyyandi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Pick one thing to finish today.",
+      "telugu": "ఈ రోజు పూర్తి చేయాల్సిన ఒక పని ఎంచుకోండి,",
+      "transliteration": "Ee roju poorti cheyyalsina oka pani enchukondi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Make your routine easier than your excuses.",
+      "telugu": "మీ రొటీన్ మీ సాకుల కంటే సులభంగా ఉండేలా చేసుకోండి,",
+      "transliteration": "Mee routine mee saakula kante sulabhamgaa undela chesukondi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Ask, what energy do I want today?",
+      "telugu": "ఈ రోజు నాకు ఏ ఎనర్జీ కావాలి అనుకోండి,",
+      "transliteration": "Ee roju naaku e energi kaavali anukondi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Say it clean, then act on it.",
+      "telugu": "స్పష్టంగా చెప్పండి, తర్వాత దానిపై చర్య తీసుకోండి,",
+      "transliteration": "Spashtangaa cheppandi, tarvaata daanipai acharya teesukondi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Turn criticism into one useful adjustment.",
+      "telugu": "విమర్శను ఒక ఉపయోగకరమైన మార్పుగా మార్చండి,",
+      "transliteration": "Vimarshanu oka upayogakaramaina maarpugaa maarchandi,",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I feel restless, like I need movement.",
+      "telugu": "నాకు అశాంతిగా ఉంది, కదలాల్సినట్టు ఉంది.",
+      "transliteration": "Naaku asaanthangaa undi, kadalaalsinaattu undi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’m annoyed, but I’ll stay kind.",
+      "telugu": "నాకు చిరాకు వస్తోంది, కానీ నేను దయగా ఉంటాను.",
+      "transliteration": "Naaku chiraaaku vastondi, kaani nenu dayagaa untanu",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Right now, I feel grateful for small things.",
+      "telugu": "ఇప్పుడే చిన్న చిన్న విషయాలకు నేను కృతజ్ఞతగా భావిస్తున్నాను.",
+      "transliteration": "Ippude chinna chinna vishayaalaku nenu kruthagnatgaa feel avuthunnaanu",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I feel relieved, like a weight lifted.",
+      "telugu": "నా భారం తగ్గిపోయినట్టు ఉంది, నాకు ఊరటగా ఉంది.",
+      "transliteration": "Naa bhaaram taggipooyinattu undi, naaku uuratgaa undi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’m feeling tender, please speak softly.",
+      "telugu": "నాకు మృదుత్వంగా ఉంది, దయచేసి మెల్లగా మాట్లాడండి.",
+      "transliteration": "Naaku mruduvtvamgaa undi, dayachesi mellagaa maatlaadandi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I keep thinking, and I can’t sleep.",
+      "telugu": "నేను ఆలోచించడం ఆపలేకపోతున్నాను, నిద్ర రావడం లేదు.",
+      "transliteration": "Nenu alochinchadam aapalekapothunnaanu, nidra ravadam ledu",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I feel embarrassed about that mistake.",
+      "telugu": "ఆ తప్పు గురించి నాకు ఇబ్బందిగా ఉంది.",
+      "transliteration": "Aa tappu gurinchi naaku ibbandigaa undi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "What’s the spiciest item you have?",
+      "telugu": "మీ దగ్గర ఉన్న అత్యంత కారమైన వంటకం ఏది?",
+      "transliteration": "Mee daggara unna atYANTHICARA-maina vantakam Edi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Do you offer vegan options?",
+      "telugu": "మీ దగ్గర వెగన్ ఎంపికలు ఉన్నాయా?",
+      "transliteration": "Mee daggara vegan EMpikal unnayyaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’ll order for two, please.",
+      "telugu": "దయచేసి ఇద్దరికి ఆర్డర్ ఇస్తాను.",
+      "transliteration": "DayachEsi iddari ki order istanu.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Can I get it mild, please?",
+      "telugu": "దయచేసి కొంచెం తక్కువ కారంగా ఇవ్వగలరా?",
+      "transliteration": "DayachEsi KONchem takkuva CARAMga ivvagalaraa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Which sauce goes best with this?",
+      "telugu": "ఇది తో ఏ సాస్ బాగా పడుతుంది?",
+      "transliteration": "Idi to E sAA suy bAga paDutundi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Do you have plain rice available?",
+      "telugu": "సాధారణ బియ్యం అందుబాటులో ఉందా?",
+      "transliteration": "Saadharanam BIyYam andu-baatulo undaa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Can you toast the bread first?",
+      "telugu": "బ్రెడ్ ముందుగా టోస్ట్ చేసి ఇవ్వగలరా?",
+      "transliteration": "Bread munduga toast chEsi ivvagalaraa?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I want to kiss you slowly",
+      "telugu": "నేను నీతో మెల్లిగా ముద్దు పెట్టుకోవాలనుకుంటున్నాను",
+      "transliteration": "Nenu neetO MELLIGA muddu pettukOvAlanukuntunnanu",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "You make me feel understood",
+      "telugu": "నువ్వు నాకు అర్థమయ్యానట్టు చేస్తావు",
+      "transliteration": "Nuvvu naaku ARDHAM ayyAnattu chEstAvu",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Let’s talk, just you and me",
+      "telugu": "మనం మాట్లాడుకుందాం, నువ్వూ నేనూ",
+      "transliteration": "Manam mATlADukundAm, NuvvU nEnU",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I’m happiest when you’re near",
+      "telugu": "నువ్వు దగ్గర్లో ఉన్నప్పుడు నాకు అన్నీ ఆనందమే",
+      "transliteration": "Nuvvu daggarlo unnaappuDu naaku anni ANANDAMe",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Your honesty steadies my heart",
+      "telugu": "నీ నిజాయితీ నా హృదయాన్ని నిలబెడుతుంది",
+      "transliteration": "Nee NIJAayitee naa HRUDayaanni nilabettEdi",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "I choose your comfort, every day",
+      "telugu": "ప్రతిరోజూ నీ సౌకర్యం నాది కూడా",
+      "transliteration": "PratirOjU nee SAUKaryam naadi koodA",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
+    },
+    {
+      "english": "Please stay, even if it’s messy",
+      "telugu": "అన్నీ గందరగోళంగా ఉన్నా, దయచేసి ఉండిపో",
+      "transliteration": "Anni gandaragOLamgaa unnaA, dayachEsi unDipO",
+      "category": "Love",
+      "generated_at": "2026-12-18T22:13:59.622799"
     }
   ],
-  "last_updated": "2026-12-17T22:18:52.201188"
+  "last_updated": "2026-12-18T22:13:59.622799"
 }
