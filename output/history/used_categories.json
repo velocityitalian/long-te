@@ -1315,7 +1315,39 @@
     {
       "category": "Travel & Airport",
       "date": "2026-12-19"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-20"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-20"
     }
   ],
-  "last_updated": "2026-12-19T21:31:53.289153"
+  "last_updated": "2026-12-20T21:48:51.982279"
 }

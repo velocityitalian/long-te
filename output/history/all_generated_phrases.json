@@ -32895,7 +32895,399 @@
       "transliteration": "beebi maarche sadupaayaalu unnayaa?",
       "category": "Travel & Airport",
       "generated_at": "2026-12-19T21:31:53.265466"
+    },
+    {
+      "english": "Why do you need this, specifically?",
+      "telugu": "మీకు ఇది ఎందుకు ప్రత్యేకంగా అవసరం?",
+      "transliteration": "Miku idi enduku prathyekanga avasaram?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Is this for a result, or just info?",
+      "telugu": "ఇది ఒక ఫలితం కోసం నా, లేక కేవలం సమాచారం కోసం నా?",
+      "transliteration": "Idi oka phalitam kosama, leka kevlam information kosama?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "What’s driving your request today?",
+      "telugu": "ఈ రోజు మీ అభ్యర్థనను నడిపిస్తున్న కారణం ఏమిటి?",
+      "transliteration": "Ee roju mi abhyarthananu nadipistunna karanam emaiti?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "What do you hope happens next?",
+      "telugu": "ఇక్కడ తర్వాత ఏమి జరిగితే బాగుంటుందని మీరు ఆశిస్తున్నారు?",
+      "transliteration": "Ikkada tarvata emi jarigithe baguntundani miru asha padutunnaru?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I need your main reason, today.",
+      "telugu": "నాకు మీ ప్రధాన కారణం ఈ రోజే కావాలి.",
+      "transliteration": "Naaku mi pradhana karanam ee roje kavali.",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Are you checking options, or committing?",
+      "telugu": "మీరు ఆప్షన్లు చూస్తున్నారా, లేక నిర్ణయం తీసుకుంటున్నారా?",
+      "transliteration": "Meeru options chustunnara, leka nirdharanam teesukuntunnara?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "What problem are you really trying to solve?",
+      "telugu": "నిజంగా మీరు ఏ సమస్యని పరిష్కరించాలని చూస్తున్నారు?",
+      "transliteration": "Nijamga mīru ē samasyani parishkar chustunnaru?",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Let’s make a simple timeline",
+      "telugu": "మనం ఒక సింపుల్ టైమ్‌లైన్ తయారుచేద్దాం",
+      "transliteration": "ManaM oka SIMPLE TIMELINE tayaaru cheddam",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "First, list everything we must do",
+      "telugu": "మొదట, మనం చేయాల్సిన ప్రతిదాన్ని లిస్ట్ చేద్దాం",
+      "transliteration": "Modata, manaM cheyyaalsina pratidini LIST cheddam",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "What’s our realistic order of tasks?",
+      "telugu": "మనకి నిజంగా సాధ్యమయ్యేలా టాస్కుల క్రమం ఏమిటి?",
+      "transliteration": "Manaki nijamga saadhyamela TASKS y kramam emiti?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Let’s set roles for decisions only",
+      "telugu": "నిర్ణయాలకే పాత్రలు ఎవరికివ్వాలో నిర్ణయిద్దాం",
+      "transliteration": "Nirnayaalake PAATRA lu evarikivvaalo nirnayincha dam",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "We should confirm resources before starting",
+      "telugu": "ప్రారంభించేముందు అవసరమైన వనరులు కచ్చితంగా చూసుకుందాం",
+      "transliteration": "Paarambhinche mundu avasaramin inava raalu kacchitanga choosukundam",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Can we check the checklist together?",
+      "telugu": "మనం కలిసే చెక్‌లిస్ట్ చూసుకుంటామా?",
+      "transliteration": "ManaM kalise CHECKLIST choosukuntaama?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Let’s plan a calm, steady pace",
+      "telugu": "అలసట లేకుండా, స్థిరంగా నెమ్మదిగా ముందుకెళ్లేలా ప్లాన్ చేద్దాం",
+      "transliteration": "Alasata lekunda, sthiranga nemmadi ga mundu kellega plan cheddam",
+      "category": "Making Plans",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I can learn fast, and kindly.",
+      "telugu": "నేను త్వరగా నేర్చుకోగలను, దయతోనే.",
+      "transliteration": "nenu tvaragaa nerchukogalanU, dayatO ne",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I trust my instincts before I speak.",
+      "telugu": "నేను మాట్లాడే ముందు నా అంతఃప్రేరణను నమ్ముతాను.",
+      "transliteration": "nEnu maatlaaDE mundu naa anthahprEraNanu nammutaanu",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "My nervousness is energy, not danger.",
+      "telugu": "నా టెన్షన్ శక్తి, ప్రమాదం కాదు.",
+      "transliteration": "naa tension shakti, pani dhaamanam kaadu",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I can disagree and still respect.",
+      "telugu": "నేను విభేదించగలను, అయినా గౌరవంగా ఉంటాను.",
+      "transliteration": "nEnu vibhEdhinchagalanu, ainaa gOvarvanga untaanu",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I show up, even if I'm unsure.",
+      "telugu": "నాకు అనుమానం ఉన్నా, నేను హాజరవుతాను.",
+      "transliteration": "naaku anumaanam unnaaa, nEnu haajaaravutaanu",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I can start again, without shame.",
+      "telugu": "నేను మళ్లీ మొదలుపెట్టగలను, సిగ్గు లేకుండా.",
+      "transliteration": "nEnu mallii modalupeTTagalanu, siggu lEkunDaa",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I bring value, not perfection.",
+      "telugu": "నేను పరిపూర్ణత కాదు, విలువ తీసుకొస్తాను.",
+      "transliteration": "nEnu paripUrNatA kaadu, viluva teesukostaanu",
+      "category": "Confidence",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Hope, I’m not done yet.",
+      "telugu": "ఆశ, నేను ఇంకా పూర్తయ్యలేదు.",
+      "transliteration": "ASHA, NENU INKA POORTYALEDHU",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I can hope, even with shaky feelings.",
+      "telugu": "నా మనసు కంపించినా నేను ఆశించగలను.",
+      "transliteration": "NAA MANASU KAMPINAA NAENU AASHINCHAGALANU",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Hope says, try the honest version.",
+      "telugu": "ఆశ, నిజమైన ప్రయత్నం చేయి అంటుంది.",
+      "transliteration": "ASHA, NIJAMAINA PRAYAThNAM CHEYYI ANTUNDI",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I’ll keep showing up, with hope.",
+      "telugu": "ఆశతోనే నేను ముందుకు వస్తూనే ఉంటాను.",
+      "transliteration": "ASHA THONE NENU MUNDHUKI VASTOONE U NTAANU",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "One more breath, and I choose hope.",
+      "telugu": "ఒక ఇంకో శ్వాస, నేను ఆశనే ఎంచుకుంటాను.",
+      "transliteration": "OKA INKO SHVAASA, NENU AASHANE ENCHUKUNTAANU",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Hope turns waiting into gentle action.",
+      "telugu": "ఆశ ఎదురు చూడడాన్ని మృదువైన చర్యగా మారుస్తుంది.",
+      "transliteration": "ASHA E DURU CHOODBADANNI MRUDUVAI NA CHARYAGAA MAARUSTHUNDI",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I’ll text back softly, with hope.",
+      "telugu": "నేను సాఫీగా స్పందిస్తాను, ఆశతోనే.",
+      "transliteration": "NENU SAFIGA SPANDIS TAA NU, ASHATHONE",
+      "category": "Hope",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I train, not quit, today.",
+      "telugu": "నేడు నేను సాధన చేస్తాను, వదలను.",
+      "transliteration": "NEDU nenu SĀDHana chestānu, vadalanu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Keep working, even if slow.",
+      "telugu": "ఆలస్యమైనా పని కొనసాగించు.",
+      "transliteration": "ĀLAYSAMAINĀ pani konasāgimpu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I fall back, then rise again.",
+      "telugu": "నేను వెనక్కి పడినా, మళ్ళీ లేస్తాను.",
+      "transliteration": "Nēnu venakki padinā, malli lEstānu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "One more attempt, then another.",
+      "telugu": "ఇంకోసారి ప్రయత్నం, ఆ తర్వాత ఇంకోసారి.",
+      "transliteration": "INKO sāri prayatnam, ā taruvāta INKO sāri.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I do it despite distractions.",
+      "telugu": "చుట్టూ గందరగోళం ఉన్నా నేను చేస్తాను.",
+      "transliteration": "Chuttu gandaGōLam unna ānā nenu chestānu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "When I doubt, I still act.",
+      "telugu": "నాకు సందేహం వచ్చినా, నేను చేస్తాను.",
+      "transliteration": "Nāku sandēham vachchinā, nēnu chestānu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I’m building consistency, day by day.",
+      "telugu": "రోజురోజుకీ నమ్మకమైన పట్టుదల కడుతున్నాను.",
+      "transliteration": "ROJUROJUKĪ nammakaMaina paTTudala kaDutunnānu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Do you have it on clearance?",
+      "telugu": "ఇది క్లియరెన్స్‌లో ఉందా?",
+      "transliteration": "Idi CLEARANCE-lo undaa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Is there a price for a set?",
+      "telugu": "ఇది సెట్టుకు ఎంత అవుతుంది?",
+      "transliteration": "Idhi SETtuku entha avuthundi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Can I see the barcode price?",
+      "telugu": "బార్కోడ్‌పై ఉన్న ధర చూపిస్తారా?",
+      "transliteration": "BARKODEpai unna dhara choopisthaaraa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "How much is the delivery?",
+      "telugu": "డెలివరీకి ఎంత అవుతుంది?",
+      "transliteration": "Deliveryki entha avuthundi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "What discounts are available today?",
+      "telugu": "ఈరోజు ఎలాంటి డిస్కౌంట్లు ఉన్నాయి?",
+      "transliteration": "EeROJU elanti DISTLU unnayi?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Do you have a loyalty deal?",
+      "telugu": "లాయల్టీ ఆఫర్ ఏమైనా ఉందా?",
+      "transliteration": "LOYALTY offer emainaa undaa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Can I pay extra for express delivery?",
+      "telugu": "ఎక్స్‌ప్రెస్ డెలివరీకి అదనంగా చెల్లించవచ్చా?",
+      "transliteration": "Express DELIVERYki ADANANGA chellinchavachaa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "What if your hope grows today?",
+      "telugu": "ఈరోజే మీ ఆశ పెరిగితే ఏమవుతుంది?",
+      "transliteration": "eeoje mee aasha perigithe ema aithundi?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Let your kindness be your compass.",
+      "telugu": "మీ దయ మీ దిక్సూచి కావాలి.",
+      "transliteration": "mee daya mee diksuchi kaavali.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "When you fall, stand up quietly.",
+      "telugu": "మీరు పడితే, నెమ్మదిగా లేచండి.",
+      "transliteration": "meeru padithe, nemmadhigaa lechandi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Pick one brave thing, then do it.",
+      "telugu": "ఒక ధైర్యమైన పని ఎంచుకుని చేయండి.",
+      "transliteration": "oka dhairyamainaa pani enchukuni cheyyandi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Small steps still build strong spirit.",
+      "telugu": "చిన్న అడుగులు కూడా బలమైన స్ఫూర్తిని నిర్మిస్తాయి.",
+      "transliteration": "chinna adugulu kooda balamainaa sphurtini nirminchuthaayi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Speak to yourself with respect.",
+      "telugu": "మీతో మాట్లాడేటప్పుడు గౌరవంగా మాట్లాడండి.",
+      "transliteration": "meetho maatladetappudu gouravamgaa maatladandi.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Turn setbacks into lessons, not labels.",
+      "telugu": "వెనుకడుగులను పాఠాలుగా మార్చండి, లేబుళ్లుగా కాదు.",
+      "transliteration": "venukadugulanu paathaalugaa maarchandi, lebulugaa kaadu.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Yes, that matches my thoughts.",
+      "telugu": "అవును, అది నా ఆలోచనలతో సరిపోతుంది.",
+      "transliteration": "Avunu, adi naa alochanalto saripothundi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I can get behind that idea.",
+      "telugu": "ఆ ఆలోచనకు నేను సమ్మతించగలను.",
+      "transliteration": "Aa alochanaku nenu sammathinchagalanu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "That seems right to me overall.",
+      "telugu": "మొత్తం మీద అది నాకు సరైనట్టే అనిపిస్తోంది.",
+      "transliteration": "Moththam meeda adi naaku saari-nattE anipisthondi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Let’s agree to disagree for now.",
+      "telugu": "ఇప్పటికైతే మనం విభేదించినట్టు అంగీకరిద్దాం.",
+      "transliteration": "Ippatikaithe manam vibhedinchinaTtu oppukundhaam.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I’m not sure that will work.",
+      "telugu": "అది పనిచేస్తుందో నాకు ఖచ్చితంగా తెలియదు.",
+      "transliteration": "Adi panichesthundho naaku kachchithamgaa theliyadu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I respect your opinion, though.",
+      "telugu": "అయినా మీ అభిప్రాయాన్ని నేను గౌరవిస్తాను.",
+      "transliteration": "Ainaa mee abhipraayaanni nenu gouravistaanu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "I disagree, but I follow your point.",
+      "telugu": "నాకు ఒప్పుకోలేదు, కానీ మీ మాట అర్థమవుతోంది.",
+      "transliteration": "Naaku oppuko-ledu, kaani mee maata ardhamavuthundi.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T21:48:51.953389"
     }
   ],
-  "last_updated": "2026-12-19T21:31:53.265466"
+  "last_updated": "2026-12-20T21:48:51.953389"
 }
