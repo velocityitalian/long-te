@@ -33679,7 +33679,399 @@
       "transliteration": "SARADÁGÁ RIBBON CUT CHEDDÁM!",
       "category": "Celebrations & Parties",
       "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I answer slowly, not instantly.",
+      "telugu": "నేను తొందరగా కాదు, నెమ్మదిగా సమాధానం ఇస్తాను.",
+      "transliteration": "Nenu TONDARAGA kaadu, NEMMADIGA SAMADHANAM isthaanu.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I stand up, stretch, reset my focus.",
+      "telugu": "నేను లేచి నిలబడి, స్ట్రెచ్ చేసి, నా ఫోకస్‌ని రీసెట్ చేస్తాను.",
+      "transliteration": "Nenu LECHI nilabadi, STRETCH chesi, naa FOCUS ni reeset chestaanu.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I switch off one app, gently.",
+      "telugu": "నేను ఒక యాప్‌ని ఒక్కటే ఆఫ్ చేసి, నెమ్మదిగా తిరిగి వస్తాను.",
+      "transliteration": "Nenu oka APP ni okkate OFF chesi, NEMMADIGA tirigi vasthaanu.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "My body leads, my mind follows.",
+      "telugu": "నా శరీరం ముందు, నా మనసు తర్వాత.",
+      "transliteration": "Naa SHARIRAM mundu, naa MANASU taruvaatha.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I pause before every reply, truly.",
+      "telugu": "ప్రతి సమాధానం పంపించే ముందు, నిజంగా ఆగుతాను.",
+      "transliteration": "Prathi SAMADHANAM pampinche mundu, nijamgaa aagutaanu.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I keep my phone face down, today.",
+      "telugu": "ఈ రోజు నా ఫోన్‌ని ముఖం కిందపెట్టి ఉంచుతాను.",
+      "transliteration": "Ee roju naa phone ni mukham kindapetti unchuthaanu.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I choose one small win, then breathe.",
+      "telugu": "ఒక చిన్న విజయం ఎంచుకుని, ఆ తర్వాత నేను ఊపిరి తీసుకుంటాను.",
+      "transliteration": "Oka chinna vijayam enchukuni, aa taruvaatha nenu UPIRI thisukuntaanu.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I turn mistakes into new drafts.",
+      "telugu": "నేను తప్పులను కొత్త డ్రాఫ్ట్లుగా మార్చుకుంటాను,",
+      "transliteration": "nēnu tappulanu kotta draaftluga māarchukuntaanu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I doodle while ideas breathe.",
+      "telugu": "ఆలోచనలు ఊపిరి తీసుకుంటుండగా, నేను గీతలు గీస్తాను,",
+      "transliteration": "aalochanalu ūpiri teesukuntundagā, nēnu gītal u geestānu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I invent captions for my mood.",
+      "telugu": "నా మూడ్‌కి సరిపోయే క్యాప్షన్‌లను నేను కనిపెడతాను,",
+      "transliteration": "nā mūḍki saripōyē kāpṣanlanu nēnu kanipedutānu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I make a plan using music beats.",
+      "telugu": "సంగీతం బీట్‌లతో నా ప్లాన్‌ని నేను తయారు చేస్తాను,",
+      "transliteration": "sangeetam bīṭl tō nā plān ni nēnu tayāru chestānu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I ask, what else could this be?",
+      "telugu": "ఇది ఇంకా వేరేలా ఎలా ఉండొచ్చు అని నేను అడుగుతాను,",
+      "transliteration": "idi inka vērēlā elā undoccā ani nēnu aḍugutānu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I remix a routine into wonder.",
+      "telugu": "సాధారణ రొటీన్‌ని నేను ఆశ్చర్యంగా రీమిక్స్ చేస్తాను,",
+      "transliteration": "sādhāraṇa rūṭīn ni nēnu āścaryanga rīmiks chestānu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I write kindness into every response.",
+      "telugu": "ప్రతి సమాధానంలోనూ నేను దయను కలుపుతాను,",
+      "transliteration": "prati samādhānanlōnū nēnu dayanu kalupūtānu,",
+      "category": "Creativity",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "We save the first bite for mom.",
+      "telugu": "మొదటి ముద్దను అమ్మకి ముందుగా ఇస్తాం.",
+      "transliteration": "Modati muddanu ammaki mundugaa istam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Before weddings, we celebrate with haldi.",
+      "telugu": "పెళ్ళికి ముందు హల్దీ వేడుక చేస్తాం.",
+      "transliteration": "Pelliki mundu haldi veduka chestam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "We make a rangoli for good vibes.",
+      "telugu": "మంచి ఫీలింగ్ కోసం రంగోలి వేస్తాం.",
+      "transliteration": "Manchi feeling kosam rangoli vestam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "On Sankranti, we fly kites together.",
+      "telugu": "సంక్రాంతి రోజున మనం కలిసి గాలిపటాలు ఎగురవేస్తాం.",
+      "transliteration": "Sankranti rojun manam kalisi gaalipataalu egaravestam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "We keep a small cow dung bowl for purification.",
+      "telugu": "పవిత్రత కోసం చిన్న గోమూత్రం, గోమయం పద్ధతులు పాటిస్తాం.",
+      "transliteration": "Pavitrata kosam chinna gomutraṁ, gomyam paddhatulu patistam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "We listen to devotional songs during chores.",
+      "telugu": "పనులు చేస్తున్నప్పుడు భక్తి పాటలు వింటాం.",
+      "transliteration": "Panulu chestunnappudu bhakti paatalu vintam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "We bless children with a forehead tilak.",
+      "telugu": "పిల్లల నుదిటిపై తిలకం పెట్టి ఆశీర్వదిస్తాం.",
+      "transliteration": "Pillala nudipai tilakam petti asirvadistam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I review, I adjust, I move.",
+      "telugu": "నేను సమీక్షిస్తాను, సరిదిద్దుతాను, ముందుకు వెళ్తాను.",
+      "transliteration": "Nenu sameekshisthaanu, sarididdhuthaanu, munduku velthaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I practice with purpose, not autopilot.",
+      "telugu": "నేను ఆలోచనతో సాధన చేస్తాను, ఆటోపైలట్ కాదు.",
+      "transliteration": "Nenu alochanatho saadhana chesthaanU, autopilot kaadu.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "One lesson, one improvement, today.",
+      "telugu": "ఒక పాఠం, ఒక మెరుగుదల, ఈరోజు.",
+      "transliteration": "Oka paatham, oka merugudala, ee roju.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I keep promises to my growth.",
+      "telugu": "అభివృద్ధికి నా మాట నిలబెడతాను.",
+      "transliteration": "Abhivruddhiki naa maata nilabedathaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Small wins, then a bigger step.",
+      "telugu": "చిన్న విజయాలు, తర్వాత పెద్ద అడుగు.",
+      "transliteration": "Chinna vijayaalu, taruvaatha pedda adugu.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I turn mistakes into training data.",
+      "telugu": "పొరపాట్లను శిక్షణ డేటాగా మార్చుకుంటాను.",
+      "transliteration": "Porapaatlanu shikshana deta gaa maarchukuntaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I ask for help before I stall.",
+      "telugu": "ఆగిపోయే ముందు నేను సహాయం అడుగుతాను.",
+      "transliteration": "Aagipoye mundu nenu sahaayam aduguthaanu.",
+      "category": "Growth",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Call an ambulance, I feel dizzy",
+      "telugu": "అంబులెన్స్‌కు కాల్ చేయండి, నాకు బాగా తిప్పుతోంది",
+      "transliteration": "AmbulanS ki kaal chEyaNDi, naaku baagaa tippiTOndi",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I can't breathe through my nose",
+      "telugu": "నాకు ముక్కు ద్వారా శ్వాస తీసుకోలేకపోతున్నాను",
+      "transliteration": "Naaku mukku dvaaraa shvaasa teeskoleekapoTunnaanu",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "My chest feels tight, help",
+      "telugu": "నా ఛాతి బిగుసుకుపోతోంది, సహాయం చేయండి",
+      "transliteration": "Naa chaaTi bigusukupoTOndi, sahayA m cheyyanDi",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "My eyes are burning and watery",
+      "telugu": "నా కళ్లను మంటలు, నీళ్లు వస్తున్నాయి",
+      "transliteration": "Naa kaLLu manTalu, neLLu vasunTunnAyi",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Chemical got on my skin, wash",
+      "telugu": "రసాయనం నా చర్మంపై పడింది, కడగండి",
+      "transliteration": "RasaayAnam naa charmapai paDiNDi, kaDagaNDi",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I cut my leg, bleeding a lot",
+      "telugu": "నా కాలు కత్తిరించుకుంది, చాలా రక్తం వస్తోంది",
+      "transliteration": "Naa kaalu kattiriñchukundi, chalaa raktaM vasTondi",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Stop the bleeding, please hold pressure",
+      "telugu": "రక్తస్రావం ఆపండి, ఒత్తిడి పెట్టండి",
+      "transliteration": "Rakta srAvaM aapandi, oTTiDi pEttanDi",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Seriously, what did you do?",
+      "telugu": "సీరియస్‌గా, నువ్వు ఏమి చేశావు?",
+      "transliteration": "Series-ga, nuvvu EEmi CHESAAVu?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "That vibe is totally different.",
+      "telugu": "ఆ వైబ్ పూర్తిగా డిఫరెంట్‌గా ఉంది.",
+      "transliteration": "Aa VAIB phoorthiga DIFARENT-ga undi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I m running late, sorry.",
+      "telugu": "నేను లేట్ అవుతున్నాను, సారీ.",
+      "transliteration": "NEnu LATE avtunnaanu, SAAREE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Keep it simple for now.",
+      "telugu": "ఇప్పటికి సింపుల్‌గా ఉంచు.",
+      "transliteration": "Ippatiki SIMPUL-ga unchU.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Tell me, how much is it?",
+      "telugu": "ఇది ఎంత అవుతుంది, చెప్పు?",
+      "transliteration": "Idi entha avuthundi, cheppu?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "You re overthinking again, relax.",
+      "telugu": "మళ్ళీ ఓవర్ థింక్ చేస్తున్నావు, లూజ్‌గా ఉండు.",
+      "transliteration": "MALLI over THINK chestunnaavu, LOoz-ga unDu.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "No, you got it wrong.",
+      "telugu": "లేదు, నువ్వు తప్పుగా అర్థం చేసుకున్నావు.",
+      "transliteration": "Ledu, nuvvu THAPPUGA artham chEsukunnaavu.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I stretch, then roll my shoulders.",
+      "telugu": "నేను స్ట్రెచ్ చేస్తాను, తరువాత భుజాలను తిప్పుతాను.",
+      "transliteration": "nēnu strech chEstānu, taruvāta bhujālanu tipputānu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I check my keys and wallet first.",
+      "telugu": "నేను ముందుగా నా తాళాలు, నా వాలెట్ చెక్ చేస్తాను.",
+      "transliteration": "nēnu mundugā nā thāḷālu, nā vālēṭ chek chEstānu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I start a load of laundry.",
+      "telugu": "నేను ఒకసారి బట్టలు ఉతికేందుకు పెట్టేస్తాను.",
+      "transliteration": "nēnu oka sari baṭṭalu utikēnduku pettEstānu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I take a real breakfast, no rush.",
+      "telugu": "నేను నిజంగా అల్పాహారం తింటాను, తొందర లేదు.",
+      "transliteration": "nēnu nijangā alpapāhāram tintānu, tōndara lēdu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I pack lunch leftovers for tomorrow.",
+      "telugu": "రేపటికి మిగిలిన భోజనం నేను ప్యాక్ చేస్తాను.",
+      "transliteration": "rēpatiki migilina bhojanam nēnu pyaak chEstānu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I wash dishes while music plays.",
+      "telugu": "సంగీతం ప్లే అవుతుండగా నేనే పాత్రలు కడుగుతాను.",
+      "transliteration": "sangītam plē avutūndagā nēnē pātralu kaḍugutānu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I do a quick desk sweep.",
+      "telugu": "నేను వెంటనే డెస్క్ చుట్టూ సర్దుకుంటాను.",
+      "transliteration": "nēnu ventanē desk cuṭṭū sardukuntānu.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I need a quick signature today.",
+      "telugu": "నాకు ఈరోజు త్వరగా సంతకం కావాలి.",
+      "transliteration": "Naaku ee roju tvaragaa santakam kaavaali.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Where’s the fastest way to submit?",
+      "telugu": "దీనిని పంపడానికి వేగమైన మార్గం ఏది?",
+      "transliteration": "Dheenini pampadaaniki vegamaina maargam Edi?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I’m heading to the meeting room now.",
+      "telugu": "నేను ఇప్పుడు సమావేశ మందిరానికి వెళ్తున్నాను.",
+      "transliteration": "Nenu ippudu saamaaja mandaraaniki velutthunnaanu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Can you grant me temporary permission?",
+      "telugu": "నాకు తాత్కాలిక అనుమతి ఇస్తారా?",
+      "transliteration": "Naaku taatkaalik anumati isthaaraa?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I’ll write up the minutes right after.",
+      "telugu": "తర్వాతనే నేను నోట్లు తయారు చేస్తాను.",
+      "transliteration": "Tarvaatane nenu notlu tayaaru chesthaanu.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "Do we have the latest version saved?",
+      "telugu": "ఇది చివరి వెర్షన్‌గా సేవ్ చేశారా?",
+      "transliteration": "Idhi chivari version gaa save cheshaara?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
+    },
+    {
+      "english": "I need to print a single page.",
+      "telugu": "నాకు ఒక్క పేజీ మాత్రమే ప్రింట్ చేయాలి.",
+      "transliteration": "Naaku okka peji maatrame print cheyyaali.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T23:21:55.983140"
     }
   ],
-  "last_updated": "2026-12-22T00:51:42.454630"
+  "last_updated": "2026-12-22T23:21:55.983140"
 }
