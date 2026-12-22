@@ -33287,7 +33287,399 @@
       "transliteration": "Naaku oppuko-ledu, kaani mee maata ardhamavuthundi.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-20T21:48:51.953389"
+    },
+    {
+      "english": "Can we review my workout plan?",
+      "telugu": "నా వర్కౌట్ ప్లాన్‌ని మరోసారి చూసుకోవచ్చా?",
+      "transliteration": "Naa varkaut plaan ni marosaari chusukovaccha?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I want to train my back today.",
+      "telugu": "ఈరోజు నా వెన్ను భాగం ట్రెయిన్ చేయాలనుకుంటున్నాను.",
+      "transliteration": "Ee roju naa vennu bhaagam train cheydaalani korukuntunnaanu.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Teach me how to warm up properly.",
+      "telugu": "సరిగ్గా వార్మ్ అప్ ఎలా చేయాలో నేర్పించండి.",
+      "transliteration": "Sariggaa warm up ela cheyaalo nerpinchandi.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "What should my heart rate feel like?",
+      "telugu": "నా హార్ట్ రేట్ ఎలా ఉండాలి?",
+      "transliteration": "Naa heart rate ela undaali?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Let’s try interval sprints, short bursts.",
+      "telugu": "చిన్న స్ప్రింట్స్‌తో ఇంటర్వల్ ట్రై చేద్దాం.",
+      "transliteration": "Chinna sprints tho interval try cheddaam.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "How do I breathe in squats?",
+      "telugu": "స్క్వాట్స్‌లో శ్వాస ఎలా తీసుకోవాలి?",
+      "transliteration": "Squats lo shvaasa ela teesukovaali?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I need a safer shoulder-friendly stretch.",
+      "telugu": "భుజాలకు సేఫ్‌గా ఉండే ఒక స్ట్రెచ్ కావాలి.",
+      "transliteration": "Bhujaalaku safe gaa unde oka stretch kaavaali.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I want to know your love language.",
+      "telugu": "నీ లవ్ లాంగ్వేజ్ ఏంటో తెలుసుకోవాలని ఉంది.",
+      "transliteration": "nee LOVE LANGwEJ ENT^O TELUSukOvAlani uNDi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Can I hold you a little longer?",
+      "telugu": "కొంచెం ఎక్కువసేపు నిన్ను హత్తుకోవచ్చా?",
+      "transliteration": "koNCHem ekkuvasepu ninNu HATTukOvachhA?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I like flirting that feels safe.",
+      "telugu": "సేఫ్‌గా అనిపించేలా ఫ్లర్ట్ చేయడం నాకిష్టం.",
+      "transliteration": "SAFE-ga anipeNchela flirt CHeyadam nAkishtam.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Tell me something you’re proud of.",
+      "telugu": "నువ్వు గర్వపడే ఒక విషయం చెప్పు.",
+      "transliteration": "nuvvu GARva paDE oka viShayam cheppu.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I’m planning for you, not impressing.",
+      "telugu": "నేను ఇంప్రెస్ చేయడం కాదు, నీ కోసం ప్లాన్ చేస్తున్నాను.",
+      "transliteration": "nEnu imPREss chEyadam kAdu, nee kOsaM pLAN chEstunnaanu.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Let’s trade tiny secrets tonight.",
+      "telugu": "ఇవాళ రాత్రి చిన్న చిన్న సీక్రెట్లు పంచుకుందాం.",
+      "transliteration": "ivAL rAtri chiNnA chiNnA SECRETlu paNchukundAm.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Your eyes say more than words.",
+      "telugu": "నీ కళ్ల మాటలకు మించిన అర్థం చెప్తాయి.",
+      "transliteration": "nee kaLLa mATalaki minchin ARdham cheptAyi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Do you have a morning pastry box?",
+      "telugu": "మీరు ఉదయం పేస్ట్రీ బాక్స్ ఇస్తారా?",
+      "transliteration": "MIRU UDAAYAM PESTRI BAKS ISTAARAA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "What pies do you offer today?",
+      "telugu": "ఈరోజు ఏ పైలు అందుబాటులో ఉన్నాయి?",
+      "transliteration": "EE ROJU E PIYLU ANDUBAA TU LO NAAYI",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Can I get a warm cinnamon roll?",
+      "telugu": "వెచ్చని దాల్చినచెక్క రోల్ ఒకటి ఇవ్వగలరా?",
+      "transliteration": "VECCHANI DAALCHINABAKKA ROL OKATI IVVAGALRAA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Do you have a fruit tart slice?",
+      "telugu": "మీ దగ్గర ఫ్రూట్ టార్ట్ స్లైస్ ఉందా?",
+      "transliteration": "MEE DAGGARA FRUIT TAART SLAIS UNDaa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Can I try your signature latte?",
+      "telugu": "మీ సిగ్నేచర్ లాటే నేను ట్రై చేయవచ్చా?",
+      "transliteration": "MEE SIGNICHER LATTE NAENU TRY CHEYAVACHAA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Is there a honey oat drizzle option?",
+      "telugu": "హనీ లేదా ఓట్ డ్రిజిల్ చేసే ఆప్షన్ ఉందా?",
+      "transliteration": "HANI LeduA OAT DRIZIL CHESE AAPSHAN UNDaa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Do you sell iced coffee by the glass?",
+      "telugu": "ఐస్‌డ్ కాఫీ గ్లాస్ తీసుకుందామా?",
+      "transliteration": "ICEd KAafi GLASS TEEKUNDAMAA?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I breathe, then I answer honestly",
+      "telugu": "నేను శ్వాస తీసుకుని, నిజాయితీగా సమాధానం ఇస్తాను",
+      "transliteration": "nEnu shvasa tīsukuni, nijāyatiigā samād hānam istānu",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I can be nervous and still lead",
+      "telugu": "నాకెన్నో భయాలు ఉన్నా నేను నడిపించగలను",
+      "transliteration": "nākEnnō bhayālu unnā nānu nadipinchagalanu",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "When it scares me, I stay kind",
+      "telugu": "నన్ను భయపెట్టినా నేను మంచిగానే మాట్లాడతాను",
+      "transliteration": "nannu bhayapēttinā nānu manchigānE māṭlāḍatānu",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I ask again, even if it’s awkward",
+      "telugu": "అసౌకర్యంగా ఉన్నా కూడా మళ్లీ అడుగుతాను",
+      "transliteration": "asaukaryangā unnaā kooda ma llī aḍugutānu",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I choose the truth, even if it hurts",
+      "telugu": "నిజం చెప్పాలి, బాధైనా సరే",
+      "transliteration": "nijam cheppāli, bādainā sarē",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I stop apologizing for taking space",
+      "telugu": "నాకు స్థలం కావాలని చెప్పడానికి క్షమాపణలు ఆపేస్తాను",
+      "transliteration": "naku sthālam kāvālan i cheppadaniki kshamāpana lu āpEstānu",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I can handle silence with steady courage",
+      "telugu": "నిశ్శబ్దం వచ్చినా, ధైర్యంగా నిలబడతాను",
+      "transliteration": "nishshabd am vachchinā, dhairyangā nilabaḍatānu",
+      "category": "Courage",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "No rush, we have time.",
+      "telugu": "రష్ లేదు, మనకు టైమ్ ఉంది.",
+      "transliteration": "rash lEdu, manaku time undi.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Breathe, then answer when ready.",
+      "telugu": "ఊపిరి తీసుకుని, రెడీ అయినప్పుడు సమాధానం చెప్పండి.",
+      "transliteration": "oopiri teesukuni, ready ayinappuDu samadhanam cheppandi.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Take it step by step, slowly.",
+      "telugu": "దశ దశగా, నెమ్మదిగా చేద్దాం.",
+      "transliteration": "dasha dasha gaa, nemmadigaa cheddaam.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "It’s okay, I’ll wait right here.",
+      "telugu": "పరవాలేదు, నేను ఇక్కడే వేచి ఉంటాను.",
+      "transliteration": "paravaaledu, nEn ikkade vEchi untAnu.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "We can pause for a minute.",
+      "telugu": "ఒక నిమిషం ఆగి చూద్దాం.",
+      "transliteration": "oka nimisham aagi chooddam.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Go slowly, focus on one part.",
+      "telugu": "నెమ్మదిగా చేయండి, ఒక భాగంపై దృష్టి పెట్టండి.",
+      "transliteration": "nemmadigaa cheyyandi, oka bhaagampai drushti pettandi.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Keep listening, don’t force it.",
+      "telugu": "వింటూ ఉండండి, బలవంతం చేయాల్సిన అవసరం లేదు.",
+      "transliteration": "vintoo undandi, balavantam cheyalsina avasaram ledu.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Can we talk for five minutes?",
+      "telugu": "మనం ఐదు నిమిషాలు మాట్లాడగలమా?",
+      "transliteration": "ManaM aidu nimishalu maatladagalamaa?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Please call me when you land.",
+      "telugu": "మీరు దిగగానే నాకు కాల్ చేయండి.",
+      "transliteration": "MeerU digagaane naaku kaal cheyyandi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I’m outside, call me back.",
+      "telugu": "నేను బయటున్నాను, మీరు మళ్లీ కాల్ చేయండి.",
+      "transliteration": "Nenu baatounnaanu, meeru malli kaal cheyyandi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I’ll WhatsApp you the details.",
+      "telugu": "నేను వివరాలు వాట్సాప్ చేస్తాను.",
+      "transliteration": "Nenu vivaraalu WhatsApp chestaanu.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Did you get my missed call?",
+      "telugu": "నా మిస్ అయిన కాల్ చూశారా?",
+      "transliteration": "Naa miss aina kaal chooshaaraa?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I sent you a photo, please check.",
+      "telugu": "నేను మీకు ఫోటో పంపాను, ఒకసారి చూడండి.",
+      "transliteration": "Nenu mee ku foto pampaanu, oka sari choodandi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Can you send the screenshot again?",
+      "telugu": "ఆ స్క్రీన్‌షాట్ మళ్లీ పంపగలరా?",
+      "transliteration": "Aa screen-shot malli pampagalaraa?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Is it going to be windy later?",
+      "telugu": "ఇంకా తర్వాత గాలి ఎక్కువగా ఉంటుందా?",
+      "transliteration": "Inkaa tharvaatha gaali ekkuvagaa untaadaa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "How is the humidity inside today?",
+      "telugu": "ఈ రోజు లోపల తేమ ఎలా ఉంది?",
+      "transliteration": "Ee roju lopala thhema ela undi?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "The sky looks so clear right now.",
+      "telugu": "ఇప్పుడే ఆకాశం చాలా క్లియర్‌గా ఉంది.",
+      "transliteration": "Ippude aakaasham chaalaa clear-ga undi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Do you feel the air getting drier?",
+      "telugu": "గాలి కాస్త పొడిగా మారుతున్నట్టు అనిపిస్తుందా?",
+      "transliteration": "Gaali kaastha podigaa maaruthunnattu anipisthundaa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I can see strong sunlight on the road.",
+      "telugu": "రోడ్డుపై బలమైన ఎండ పడుతోంది.",
+      "transliteration": "Roddupai balamaina enda paduthondi.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Should we carry an umbrella just in case?",
+      "telugu": "అనుకోకుండా వర్షం వస్తే కోసం గొడుగు తీసుకుందామా?",
+      "transliteration": "Anukokunda varsham vasthe kosam godugu theesukundamaa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Is it still cold in the evening?",
+      "telugu": "సాయంత్రం ఇంకా చలిగా ఉంటుందా?",
+      "transliteration": "Saayanthram inkaa chaligaa untundaa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Toast to new beginnings, everyone!",
+      "telugu": "కొత్త ఆరంభాలకు అందరికీ జై కొడదాం!",
+      "transliteration": "KOTTA ARAMBHÁLKI ANDARIKI JAI KODADÁM!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Come for the first pour, please.",
+      "telugu": "దయచేసి, మొదటి సర్వ్ కోసం రండి.",
+      "transliteration": "DAYACÉSI, MODATI SERV KOSAM RANDI.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "I love this music, turn it up.",
+      "telugu": "ఈ మ్యూజిక్ నాకు చాలా ఇష్టం, కొంచెం పెంచండి.",
+      "transliteration": "EE MUSIC NÁKU CHAÁLA ISHTAM, KONCHEM PENCHANDI.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Want to help with the decorations?",
+      "telugu": "డెకరేషన్లకు సహాయం చేస్తారా?",
+      "transliteration": "DEKARÉSNLKU SAHÁYAM CHESTÁRA?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Save your seat, the show starts soon.",
+      "telugu": "మీ సీటు దాచుకోండి, ప్రోగ్రామ్ త్వరలో మొదలవుతుంది.",
+      "transliteration": "MEE SEETU DÁCHUKONDI, PROGRAM TỪARLO MODALÁVUTUNDI.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Who knows the lyrics, sing with me!",
+      "telugu": "లిరిక్స్ ఎవరికైనా తెలుసా, నాతో పాడండి!",
+      "transliteration": "LIRICS EVARIKAINA TELUSÁ, NÁTHO PÁDANDI!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
+    },
+    {
+      "english": "Let’s cut the ribbon for fun!",
+      "telugu": "సరదాగా రిబ్బన్ కట్ చేద్దాం!",
+      "transliteration": "SARADÁGÁ RIBBON CUT CHEDDÁM!",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-22T00:51:42.454630"
     }
   ],
-  "last_updated": "2026-12-20T21:48:51.953389"
+  "last_updated": "2026-12-22T00:51:42.454630"
 }
