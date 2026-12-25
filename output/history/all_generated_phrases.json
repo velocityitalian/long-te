@@ -34855,7 +34855,399 @@
       "transliteration": "naaku oka BENEFICIARY jodinchaali",
       "category": "Banking & Money",
       "generated_at": "2026-12-24T23:08:15.472969"
+    },
+    {
+      "english": "I start small, I stay steady.",
+      "telugu": "నేను చిన్నగా మొదలుపెట్టి, స్థిరంగా ఉంటాను.",
+      "transliteration": "nēnu chinnagā mōdalupetti, sthirangā untānu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Speak one line, then breathe.",
+      "telugu": "ఒక లైన్ మాట్లాడి, తర్వాత శ్వాస తీసుకో.",
+      "transliteration": "oka lain māṭlāḍi, tarvāta śvās tīsukō.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Motivation follows action, not waiting.",
+      "telugu": "చర్య చేసిన తర్వాతే ప్రేరణ వస్తుంది, ఎదురు చూడదు.",
+      "transliteration": "charya chesinā taruvātē prērana vastundi, eduru chūdadu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I can do it for five minutes.",
+      "telugu": "నేను ఐదు నిమిషాలైనా చేయగలను.",
+      "transliteration": "nēnu aidhu nimishālaainā chēyagalanu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Today, I practice without performing.",
+      "telugu": "ఈ రోజు నేనూ ప్రదర్శనలా కాదు, సాధనలా చేస్తాను.",
+      "transliteration": "ee rōju nēnū pradarśanā lā kākunda, sādhana lā chēstānu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I choose comfort, then curiosity.",
+      "telugu": "ముందుగా సౌకర్యం, ఆ తర్వాత ఆసక్తి ఎంచుకుంటాను.",
+      "transliteration": "mundugā saukaryaṁ, ā taruvāta āskthi enchukuntānu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "My effort is building my voice.",
+      "telugu": "నా ప్రయత్నమే నా మాటతీరును నిర్మిస్తోంది.",
+      "transliteration": "nā prayatnamē nā māṭatīruna nirminchēdi.",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "How long will it take on foot?",
+      "telugu": "నడిచి వెళ్తే ఎంత సేపు పడుతుంది?",
+      "transliteration": "NaDiChi veLTAE entha saepu paDutundi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Is there a bus stop nearby?",
+      "telugu": "దగ్గర్లో బస్ స్టాప్ ఉందా?",
+      "transliteration": "Daggarlo bus STOP uNDA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Which side entrance is for visitors?",
+      "telugu": "విజిటర్ల కోసం ఏ వైపు ప్రవేశం ఉంటుంది?",
+      "transliteration": "ViJiTarLa kOsaM e mAIpu praVESHAM uNTuMdi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Can you help me with this street?",
+      "telugu": "ఈ వీధి గురించి నాకు చెప్పగలరా?",
+      "transliteration": "I veeDhi guriMchi naaku cheppagalaraa?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "What’s the next major road intersection?",
+      "telugu": "తర్వాతి పెద్ద రహదారి కూడలి ఏది?",
+      "transliteration": "tharVAti pedda rahadaari kooDali EDi?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Do I turn before the flyover?",
+      "telugu": "ఫ్లైఓవర్ ముందు తిరగాలా?",
+      "transliteration": "FLAiOVar muMdu thiraGAlaa?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Is there a temple near this junction?",
+      "telugu": "ఈ కూడలి దగ్గరలో ఆలయం ఉందా?",
+      "transliteration": "ee kooDali daggarlo aaLayM uNdA?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Where is the baggage claim area?",
+      "telugu": "బ్యాగేజ్ క్లెయిమ్ ఏరియా ఎక్కడ ఉంది?",
+      "transliteration": "Byaagesh kleim ereiya ekkada undi?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I need to speak to security.",
+      "telugu": "భద్రతా సిబ్బందితో మాట్లాడాలి.",
+      "transliteration": "Bhadrataa sibbhanditho maatlaadaali.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Can you confirm my flight number?",
+      "telugu": "నా విమాన నంబర్‌ని ధృవీకరించగలరా?",
+      "transliteration": "Naa vimaana nambar ni dhruvikarinchagalaraa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Where is the check-in counter for economy?",
+      "telugu": "ఎకానమీ కోసం చెక్-ఇన్ కౌంటర్ ఎక్కడ?",
+      "transliteration": "Ekaanmee kosam chek-in kaounter ekkada?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "My flight was delayed, what’s the update?",
+      "telugu": "నా ఫ్లైట్ ఆలస్యం అయింది, అప్‌డేట్ ఏమిటి?",
+      "transliteration": "Naa flait aalasyam ayyindi, ap-deit emitii?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Is there a hotel desk nearby?",
+      "telugu": "ఇక్కడ దగ్గరలో హోటల్ డెస్క్ ఉందా?",
+      "transliteration": "Ikkada daggaralo hotel desk undaa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Do I need a transit visa here?",
+      "telugu": "ఇక్కడ ట్రాన్సిట్ వీసా కావాలా?",
+      "transliteration": "Ikkada transit visa kaavaalaa?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I make space, then move forward.",
+      "telugu": "నేను స్థలం కల్పించి, ముందుకు వెళ్తాను.",
+      "transliteration": "Nēnu sthalam kalpinchi, munduku veḷtānu.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Strength is steady, not sensational.",
+      "telugu": "బలం అంటే కేవలం హంగామా కాదు, స్థిరత్వం.",
+      "transliteration": "Balam aṇṭē kēvalam hangāmā kādu, sthirata.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "My fear can ride beside me.",
+      "telugu": "నా భయం నా పక్కనే నడవనివ్వండి.",
+      "transliteration": "Nā bhayaṁ nā pakkane naḍavanivvaṇḍi.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I speak truth, even softly.",
+      "telugu": "నేను నిజాన్ని చెబుతాను, మృదువుగానే అయినా.",
+      "transliteration": "Nēnu nijānni chebutānu, mṛduvagānē ayinā.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I choose patience over rushing.",
+      "telugu": "నేను తొందర పడటం కంటే ఓపిక ఎంచుకుంటాను.",
+      "transliteration": "Nēnu tōndara paḍaṭaṁ kaṇṭē ōpika eṇchukuntānu.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I carry on, one task at a time.",
+      "telugu": "నేను కొనసాగిస్తాను, ఒక్కో పనిగా.",
+      "transliteration": "Nēnu konasāgistānu, okkō panigā.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "My boundaries make me lighter.",
+      "telugu": "నా హద్దులు నన్ను తేలికగా ఉంచుతాయి.",
+      "transliteration": "Nā haddulu nannu tikagā unchutāyi.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I practice joy like a daily habit.",
+      "telugu": "నేను సంతోషాన్ని రోజువారీ అలవాటుగా పాటిస్తాను.",
+      "transliteration": "nEnu saNtOshAnni rOjulavAri alavATugA pATistAnu",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Let today feel kinder than yesterday.",
+      "telugu": "ఈ రోజును నిన్నటికంటే మృదువుగా అనిపించుకో.",
+      "transliteration": "ii rOju ni ninnatikantE mruduvugA anipinchukO",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I share one small win with a friend.",
+      "telugu": "ఒక చిన్న విజయాన్ని ఒక స్నేహితుడితో పంచుకుంటాను.",
+      "transliteration": "oka chinna vijayAnni oka snEhitudito panchukuntAnu",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I turn my attention to what’s working.",
+      "telugu": "ఏది పనిచేస్తుందో దానిపై నా దృష్టి పెట్టుకుంటాను.",
+      "transliteration": "Edhi pani chEstundO dAnipai nA drushti peTTukuntAnu",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "My heart warms when I say thank you.",
+      "telugu": "నేను ధన్యవాదాలు చెబితే నా హృదయం వేడెక్కుతుంది.",
+      "transliteration": "nEnu dhanyavAdAlu chebitE nA hrudayam vEDekkutundi",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I forgive myself, then keep going.",
+      "telugu": "నేను నన్ను క్షమించుకుని ముందుకు సాగుతాను.",
+      "transliteration": "nEnu nannu kshaminchukuni muMdUnku sAgutAnu",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I choose one gentle pleasure right now.",
+      "telugu": "ఇప్పుడే ఒక్క మృదువైన ఆనందాన్ని ఎంచుకుంటాను.",
+      "transliteration": "ippuDE okka mruduvain anandAnni eNchukuntAnu",
+      "category": "Joy",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Settle your shoulders, now.",
+      "telugu": "ఇప్పుడు మీ భుజాలను సడలించండి, ఇప్పుడు.",
+      "transliteration": "Ippudu me bhujāluṃ saḍaliṃchandi, ippudu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Feel your feet, then soften your knees.",
+      "telugu": "మీ పాదాలు అనిపించుకోండి, తర్వాత మీ మోకాళ్లు సడలించండి.",
+      "transliteration": "Mī pādālu ani piṃchukōṇḍi, tharuvaata mī mōkāḷḷu saḍaliṃchandi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Let the room be enough for you.",
+      "telugu": "ఈ గది మీకోసం సరిపోతుంది అనుకోండి.",
+      "transliteration": "I gadhi mī kōsāṃ saripōthundi anukōṇḍi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Gently notice your eyes, no forcing.",
+      "telugu": "మీ కళ్లను సున్నితంగా గమనించండి, ఒత్తిడి లేకుండా.",
+      "transliteration": "Mī kaḷḷanu suṇṇithangā gamaniṃchandi, ottidi lēkuṃḍā.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Unclench your fingers, one by one.",
+      "telugu": "మీ వేళ్లు బిగించినట్టు ఉంటే, ఒక్కొక్కటిగా సడలించండి.",
+      "transliteration": "Mī veḷḷlu bigiṃchinaṭṭu unte, okkokkāṭigā saḍaliṃchandi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Feel your hands in the air, briefly.",
+      "telugu": "మీ చేతులు గాల్లో ఉన్నట్టు కాసేపు అనుభవించండి.",
+      "transliteration": "Mī chetulu gāllō unnattu kāsēpu anubhaviṃchandi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Relax your forehead, just a little.",
+      "telugu": "మీ నుదురు ని కొంచెం సడలించండి.",
+      "transliteration": "Mī nuduru ni koṃcheṃ saḍaliṃchandi.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I take breaks on purpose.",
+      "telugu": "నేను ఉద్దేశపూర్వకంగా విరామాలు తీసుకుంటాను.",
+      "transliteration": "Nenu udeSya pUrvakaNga viramALu tīsukuntānu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I practice gratitude in plain moments.",
+      "telugu": "సాధారణ క్షణాల్లో నేను కృతజ్ఞత సాధన చేస్తాను.",
+      "transliteration": "SādhAraNa kshaNālō nēnu krutajñata sādhanā chestānu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I talk to myself with kindness.",
+      "telugu": "నేను నాతోనే దయగా మాట్లాడుతాను.",
+      "transliteration": "Nēnu nātōnē dayagā māṭlādutānu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I choose one healthy habit today.",
+      "telugu": "నేను ఈరోజు ఒక ఆరోగ్యకర అలవాటు ఎంచుకుంటాను.",
+      "transliteration": "Nēnu ī rōju oka ārogya kar aLavatū enchu kuntānu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I trust my pace, not my panic.",
+      "telugu": "నా వేగాన్ని కాదు, నా దారిని నమ్ముతాను.",
+      "transliteration": "Nā vēgAnni kādu, nā dāri ni nammutaānu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I clean up small messes fast.",
+      "telugu": "చిన్న గందరగోళాన్ని త్వరగా చక్కదిద్దుతాను.",
+      "transliteration": "Chinna gandara gōḷānni tvaragā chakkadidḍutānu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "I drink water before I feel worse.",
+      "telugu": "నేను కంటే ముందు నీళ్లు తాగుతాను, పరిస్థితి చెడిపేలా కాకముందే.",
+      "transliteration": "Nēnu kante mundu nīḷḷu tāgutānu, paristhiti chedipēlā kākamunde.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Ask, then verify with evidence.",
+      "telugu": "అడిగి, సాక్ష్యంతో ధృవీకరించండి.",
+      "transliteration": "aDigi, sAKshyam tho dhruveeKariNchandi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Knowledge should change how you speak.",
+      "telugu": "మీ మాట తీరు జ్ఞానంతో మారాలి.",
+      "transliteration": "mee mATa teeru jNAnamtho mArAli.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Don’t memorise, understand the why.",
+      "telugu": "కేవలం గుర్తుపెట్టుకోకండి, ఎందుకు తెలుసుకోండి.",
+      "transliteration": "kevalam gurthupettukOkandI, eNdukU telusukondi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Small examples make big knowledge stick.",
+      "telugu": "చిన్న ఉదాహరణలు పెద్ద జ్ఞానాన్ని నిలబెడతాయి.",
+      "transliteration": "cinnA uDAharaNalu peddA jNAnAnni nilabeDatAyi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Catch assumptions before they steer you.",
+      "telugu": "మీకు మార్గం చూపే ముందు ఊహలను పట్టుకోండి.",
+      "transliteration": "mee ku mArgaM choope munde oohalanu paTTukondi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "When learning, notice patterns in mistakes.",
+      "telugu": "నేర్చేటప్పుడు తప్పుల్లో నమూనాలు గమనించండి.",
+      "transliteration": "nercukETo nappuDu tappu lO namooNAni gamaninchaNDi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
+    },
+    {
+      "english": "Use questions to clear your confusion.",
+      "telugu": "మీ గందరగోళాన్ని ప్రశ్నలతో విడదీయండి.",
+      "transliteration": "mee gandara gOlAni prashnalatho viDadEEyandi.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T23:06:13.919259"
     }
   ],
-  "last_updated": "2026-12-24T23:08:15.472969"
+  "last_updated": "2026-12-25T23:06:13.919259"
 }
