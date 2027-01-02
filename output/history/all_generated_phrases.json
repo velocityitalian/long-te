@@ -37599,7 +37599,399 @@
       "transliteration": "ikkadi nundi nErugA veLLe dAri undA?",
       "category": "Asking for Directions",
       "generated_at": "2026-12-31T23:46:12.703917"
+    },
+    {
+      "english": "Feel your hands, now choose ease.",
+      "telugu": "మీ చేతులను గమనించండి, ఇప్పుడు సులభత ఎంచుకోండి.",
+      "transliteration": "mee chethulanu gamaninchandi, ippudu sulabhata enchukondi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Unclench your throat, swallow once.",
+      "telugu": "మీ గొంతు బిగుతు విడిచేయండి, ఒక్కసారి మింగండి.",
+      "transliteration": "mee gonthu bigutsu vidichEyandi, okkasaari mingandi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Let your eyes rest on something still.",
+      "telugu": "ఏదో స్థిరమైన దానిపై మీ కళ్ళను నిలిపి చూడండి.",
+      "transliteration": "edhō sthiramaina daanipai mee kallanu nilipi chudandi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Relax your eyebrows, then soften the forehead.",
+      "telugu": "మీ కనుబొమ్మలను సడలించండి, తరువాత నుదిటిని نرم చేయండి.",
+      "transliteration": "mee kanubommala u s a dalinchandi, taruvata nuditini narmam cheyandi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Notice the weight of your body.",
+      "telugu": "మీ శరీరం ఉన్న బరువును గమనించండి.",
+      "transliteration": "mee shariram unna baruvunu gamaninchandi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Slowly scan, head to shoulders.",
+      "telugu": "నెమ్మదిగా స్కాన్ చేయండి, తల నుంచి భుజాల వరకు.",
+      "transliteration": "n e mma dhig a scan cheyandi, tala nunchi bhujala varaku",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Feel your spine tall, without strain.",
+      "telugu": "నొప్పి లేకుండా మీ వెన్నెముకను పొడవుగా ఉంచండి.",
+      "transliteration": "nopp i lekunda mee vennemukanu podavugaa unchandi",
+      "category": "Mindfulness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Ask why, not just what happened",
+      "telugu": "ఏమైంది అనేదానికే కాదు, ఎందుకు జరిగిందో అడుగు",
+      "transliteration": "Em ayyindo kaadhu, Enduku jarigindo adugu",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Save misunderstandings, clarify fast",
+      "telugu": "తప్పుబావనలు రావొద్దు, త్వరగా క్లియర్ చేసుకో",
+      "transliteration": "Tappu bhaavanalu raavaddu, tvaraga clear chesuko",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Check your memory with one source",
+      "telugu": "నీ జ్ఞాపకాన్ని ఒక్క నమ్మదగిన మూలంతో చెక్ చేయి",
+      "transliteration": "Nee gnaapakaanni okka nammadhagina moolam tho chek cheyi",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Practice explaining in plain words",
+      "telugu": "సాధారణ మాటల్లో చెప్పడం ప్రాక్టీస్ చేయి",
+      "transliteration": "Saadharana maatalo cheppadam practice cheyi",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Learn from someone else’s mistakes",
+      "telugu": "ఇతరులు చేసిన తప్పులనుంచి నేర్చుకో",
+      "transliteration": "ItarulU chesina tappulununchi nerchuko",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "When stuck, test one small guess",
+      "telugu": "ఇరుక్కుపోతే, ఒక్క చిన్న ఊహని పరీక్షించు",
+      "transliteration": "Irukkupothe, okka chinna oohani parikshinch u",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Connect new ideas to real life",
+      "telugu": "కొత్త ఆలోచనలను నిజజీవితంతో కలుపుకో",
+      "transliteration": "Kotta alochanalani nijajeevitam tho kalupuko",
+      "category": "Wisdom",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I don’t negotiate with quitting.",
+      "telugu": "నేను త్యజించడంపై చర్చించను.",
+      "transliteration": "Nenu thyajinchadam pai charchinchanu.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Even messy practice counts today.",
+      "telugu": "ఈరోజు కాస్త అస్తవ్యస్తంగా చేసినా విలువ ఉంది.",
+      "transliteration": "Eeroju kaasta asthavyasthanga chesinaa viluva undi.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I adjust, then I continue.",
+      "telugu": "నేను సరిచేసుకుంటాను, తర్వాత కొనసాగిస్తాను.",
+      "transliteration": "Nenu sarichesukuntaanu, tarwaatha konasaagisthaanu.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Small effort, steady heart.",
+      "telugu": "చిన్న ప్రయత్నం, స్థిరమైన మనసు.",
+      "transliteration": "Chinna prayatnam, sthiramaina manasu.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I’ll show up, even late.",
+      "telugu": "నేను ఆలస్యమైనా వచ్చినే ఉంటాను.",
+      "transliteration": "Nenu aalasyamaina kooda vachchinee untaanu.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I restart without shame.",
+      "telugu": "నాకెందుకు సిగ్గు, నేను మళ్లీ మొదలెడతాను.",
+      "transliteration": "Naakenduku siggu, nenu malli modalidathaaanu.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I stay calm, and I persist.",
+      "telugu": "నేను ప్రశాంతంగా ఉంటాను, పట్టుదలగా కొనసాగిస్తాను.",
+      "transliteration": "Nenu prashaanthanga untaanu, pattudalga konasaagisthaanu.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Do you have this in my size?",
+      "telugu": "దీనిని నా సైజ్‌లో ఉందా?",
+      "transliteration": "Deenini naa saiz-lo undaa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "What’s the price for the smallest pack?",
+      "telugu": "అత్యంత చిన్న ప్యాక్ ధర ఎంత?",
+      "transliteration": "Atyanta chinna pack dhara entha?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Can I see the color options, please?",
+      "telugu": "దయచేసి రంగుల ఎంపికలు చూపించగలరా?",
+      "transliteration": "Dayachesi rangula empikalu choopinchagalaraa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Is there a discount for buying together?",
+      "telugu": "ఇద్దరం కలిసి కొనగానే డిస్కౌంట్ ఉందా?",
+      "transliteration": "Iddaram kalisi konagaaane discount undaa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "How much is the final price for this item?",
+      "telugu": "ఈ ఐటం చివరి ధర ఎంత?",
+      "transliteration": "Ee item chivari dhara entha?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Do I need to pay for bags here?",
+      "telugu": "ఇక్కడ బ్యాగ్‌కి ఛార్జ్ ఉందా?",
+      "transliteration": "Ikkada bagh-ki chaarj undaa?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Do you charge extra for gift wrapping?",
+      "telugu": "గిఫ్ట్ ర్యాపింగ్‌కి అదనంగా చెల్లించాలా?",
+      "transliteration": "Gift wrapping-ki adana ga chellinchala?",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "You are stronger than this moment",
+      "telugu": "ఈ క్షణం కంటే మీరు బలంగా ఉన్నారు",
+      "transliteration": "Ee KSHaNaM kante meeru BALAnga unnAru",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Pick one value, then act",
+      "telugu": "ఒక విలువను ఎంచుకుని, దానికి అనుగుణంగా నడుచుకోండి",
+      "transliteration": "Oka viluvanu ENchukoni, dAniki anuguNaMga naDuchukondi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Hope gets louder when you move",
+      "telugu": "మీరు కదిలితే ఆశ గట్టిగా వినిపిస్తుంది",
+      "transliteration": "Meeru kaDiliste ASha gaTTigA vinipistundi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Let effort be your proof of worth",
+      "telugu": "మీ విలువకు సాక్ష్యంగా ప్రయత్నాన్ని చేసుకోండి",
+      "transliteration": "Mee vIvalu ku sAkSHyanga prayatnAnni chEsukondi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Start messy, finish meaningful",
+      "telugu": "అస్తవ్యస్తంగా మొదలుపెట్టి, అర్థవంతంగా పూర్తి చేయండి",
+      "transliteration": "asTHyavastanga modalu peTTi, aRTHavantaMga pUrti chEyaNdi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Speak encouragement before advice",
+      "telugu": "సలహా కన్నా ముందు మీకే ప్రోత్సాహం చెప్పండి",
+      "transliteration": "sala hA kanna mundu meeke prOtsAhAnni cheppandi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Make today a brave habit day",
+      "telugu": "ఈ రోజు ఒక ధైర్యపు అలవాటు రోజుగా చేసుకోండి",
+      "transliteration": "ee rOju oka dhaIryapu alavAatu rOjugA chEsukondi",
+      "category": "Inspiration",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "So glad we made it, thanks!",
+      "telugu": "మనం వచ్చాం కదా, ధన్యవాదాలు!",
+      "transliteration": "ManaM vachaam kada, dhanYavaadaalu!",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Thanks for your help getting here.",
+      "telugu": "ఇక్కడికి రావడానికి మీ సహాయం కోసం ధన్యవాదాలు.",
+      "transliteration": "IkkaDiki raavadaniki mee sahaayaM kosam dhanYavaadaalu.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I’m happy to meet you properly.",
+      "telugu": "మీని సరైన రీతిలో కలవడం సంతోషంగా ఉంది.",
+      "transliteration": "MeeNi sarain rItilo kalavadam santoSHangaa undi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "You look familiar, have we met?",
+      "telugu": "మీరు నాకు పరిచయంగా ఉన్నారు, మనం ఎక్కడైనా కలిశామా?",
+      "transliteration": "MeeRU naaku parichayaMgaa unnaaru, manaM ekkaDainaa kalisaamaa?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "What’s your name, please?",
+      "telugu": "మీ పేరు ఏమిటి, దయచేసి?",
+      "transliteration": "Mee peru emaiti, dayachEsi?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I’m really glad to connect with you.",
+      "telugu": "మీతో కనెక్ట్ కావడం నిజంగా సంతోషంగా ఉంది.",
+      "transliteration": "MeeTo konneKT kaavadam nijanga santoSHangaa undi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Let me introduce my colleague too.",
+      "telugu": "నా సహచరుడిని కూడా పరిచయం చేస్తాను.",
+      "transliteration": "Naa sahacharuni koodaa parichayaM chEstaanu.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I’m not going to punish you.",
+      "telugu": "నేను నిన్ను శిక్షించను,",
+      "transliteration": "nEnu ninnu shikshinchanu,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Let’s clear the air right now.",
+      "telugu": "ఇప్పుడు మనస్పర్థని తొలగిద్దాం,",
+      "transliteration": "ippuḍu manasparṡani tolagiddāṁ,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I forgive you, even if it stings.",
+      "telugu": "నొప్పి ఉన్నా, నేను నిన్ను క్షమిస్తున్నాను,",
+      "transliteration": "noppī unnaā, nEnu ninnu kshamisthunnānu,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "We can rebuild trust slowly.",
+      "telugu": "మనము నమ్మకాన్ని آهస్తుగా మళ్ళీ నిర్మించుకుందాం,",
+      "transliteration": "manamu nammakaṁni āhstaṅgā mallī nirmāṇachukundāṁ,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I’m choosing calm over resentment.",
+      "telugu": "ఆక్రోశం కంటే ప్రశాంతతని ఎంచుకుంటున్నాను,",
+      "transliteration": "ākroṡaṁ kante praṡāṁtataṇi enchukuntunnānu,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Your mistake doesn’t define us.",
+      "telugu": "మీ తప్పు మనల్ని నిర్వచించదు,",
+      "transliteration": "mī tappu manalni nirvachiṁchadu,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I’ll let the old story fade.",
+      "telugu": "పాత కథ మాయమవనివ్వాలి,",
+      "transliteration": "pāta katha māyamavanivvāli,",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Hope, even when my voice shakes.",
+      "telugu": "ఆశ, నా మాట వణికినా సరే.",
+      "transliteration": "Āsha, nā māṭa vaṇikīnā sare.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I let hope loosen my grip.",
+      "telugu": "ఆశ నా పట్టు కొంచెం వదుల్చుతుంది.",
+      "transliteration": "Āsha nā paṭṭu koñchem vaḍulchutundi.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Hope makes space for an apology.",
+      "telugu": "ఆశ క్షమాపణ చెప్పడానికి చోటు ఇస్తుంది.",
+      "transliteration": "Āsha kṣamāpaṇa cheppadaniki chōṭu istundi.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I choose hope, then I rest.",
+      "telugu": "ఆశను ఎంచుకుని, నేను విశ్రాంతి తీసుకుంటాను.",
+      "transliteration": "Āshanu enchukuni, nēnu vishrānti tīsukuntānu.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Hope helps me send the message.",
+      "telugu": "ఆశ నన్ను సందేశం పంపించేలా చేస్తుంది.",
+      "transliteration": "Āsha nannu sandēśaṁ pampēlā chēstundi.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "Hope turns overthinking into action.",
+      "telugu": "అతి ఆలోచనను ఆశ చర్యగా మారుస్తుంది.",
+      "transliteration": "Ati ālōchananu āsha charyagā mārustundi.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
+    },
+    {
+      "english": "I hold hope while I wait.",
+      "telugu": "నేను వేచి ఉన్నప్పటికీ ఆశను పట్టుకుంటాను.",
+      "transliteration": "Nēnu vēchi unnaippatikī āshānni paṭṭukuntānu.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T23:54:17.534802"
     }
   ],
-  "last_updated": "2026-12-31T23:46:12.703917"
+  "last_updated": "2027-01-01T23:54:17.534802"
 }
